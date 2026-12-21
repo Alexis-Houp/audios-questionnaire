@@ -43,7 +43,7 @@
   var a = document.getElementById('a'), b = document.getElementById('b'),
       ic = document.getElementById('ic'), r = document.getElementById('r'),
       p = document.getElementById('p'), t = document.getElementById('t');
-  a.src = f;
+  a.src = 'https://raw.githubusercontent.com/Alexis-Houp/audios-questionnaire/main/' + f;
   var PLAY = 'M4 2.5v11l9-5.5z', PAUSE = 'M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z';
   function fmt(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   b.onclick = function () { if (a.paused) { a.play(); } else { a.pause(); } };
