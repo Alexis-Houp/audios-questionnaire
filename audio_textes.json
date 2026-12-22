@@ -27,7 +27,7 @@
 [
 "Q005.mp3",
 "Question 5",
-"Question 5. Pour vos enfants nés après le premier concerné, avez-vous repéré les signes plus tôt? Oui. Non. Je n'ai pas d'enfant plus jeune concerné."
+"Question 5. Pour vos autres enfants concernés, avez-vous repéré les signes plus tôt? Oui. Non. Je n'ai pas d'enfant plus jeune concerné."
 ],
 [
 "Q006.mp3",
@@ -57,7 +57,7 @@
 [
 "Q011.mp3",
 "Question 11",
-"Question 11. Finalement, pour le deuxième enfant accompagné, son accompagnement a été : Plus léger que celui du premier ou de la première. À peu près équivalent. Plus lourd. Non concerné, pas d'autre enfant accompagné."
+"Question 11. Finalement, pour votre deuxième enfant accompagné, son accompagnement a été : Plus léger que celui du premier ou de la première. À peu près équivalent. Plus lourd. Non concerné, pas d'autre enfant accompagné."
 ],
 [
 "Q012.mp3",
@@ -72,12 +72,12 @@
 [
 "Q014.mp3",
 "Question 14",
-"Question 14. Pour ce deuxième enfant, quel était votre reste à charge par séance dans cette discipline, après remboursements de la Sécurité sociale et de votre mutuelle? Rien. Moins de 30 €. Entre 30 et 60 €. Plus de 60 €. Je ne sais plus. Non concerné, pas d'autre enfant accompagné."
+"Question 14. Pour ce deuxième enfant, quel était votre reste à charge par séance dans cette discipline, après remboursements de la Sécurité sociale et de votre mutuelle? 0 euro. Moins de 30 €. Entre 30 et 60 €. Plus de 60 €. Je ne sais plus. Non concerné, pas d'autre enfant accompagné."
 ],
 [
 "Encadre_avant_Q015.mp3",
 "Encadré « Pour la suite »",
-"Pour la suite. La suite du questionnaire porte sur un seul de vos enfants: celui qui a vu le plus de professionnels différents. Si 2 sont à égalité, prenez l'aîné. Plus loin, nous reviendrons sur les autres enfants."
+"Pour la suite. La suite du questionnaire porte sur un seul de vos enfants: celui qui a vu le plus de professionnels. Si 2 sont à égalité, prenez l'aîné. Plus loin, nous reviendrons sur les autres enfants."
 ],
 [
 "Q015.mp3",
@@ -162,7 +162,7 @@
 [
 "Q031.mp3",
 "Question 31",
-"Question 31. Si oui, un nouveau bilan a-t-il été fait? Oui, un bilan complet. Un bilan plus court. Non, le bilan existant a été repris. Je ne sais plus. Nous n'avons pas changé de professionnel."
+"Question 31. Si oui, un nouveau bilan a-t-il été fait? Oui, un bilan complet. Oui, un bilan plus court. Non, le bilan existant a été repris. Je ne sais plus. Nous n'avons pas changé de professionnel."
 ],
 [
 "Q032.mp3",
@@ -187,7 +187,7 @@
 [
 "Q035_1_a.mp3",
 "Question 35.1 années",
-"Passons aux choses sérieuses, c'est la partie la plus dense, tenez bon! Partie C. Les séances: ce que vous avez payé, et ce que cela valait vraiment pour vous. Question 35. Pour chaque discipline que votre enfant a suivie, remplissez sa ligne. Pour chaque ligne, il y a 3 questions. Question 35 partie une. Orthophonie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans et plusse. Je ne sais plus."
+"Passons aux choses sérieuses, c'est la partie la plus dense, tenez bon! Partie C. Les séances: ce que vous avez payé, et ce que cela valait vraiment pour vous. Question 35. Pour chaque discipline que votre enfant a suivie, répondez aux 3 questions. Question 35 partie une. Orthophonie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
 ],
 [
 "Q035_1_b.mp3",
@@ -202,7 +202,7 @@
 [
 "Q035_2_a.mp3",
 "Question 35.2 années",
-"Question 35 partie 2. Psychomotricité : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans et plusse. Je ne sais plus."
+"Question 35 partie 2. Psychomotricité : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
 ],
 [
 "Q035_2_b.mp3",
@@ -217,7 +217,7 @@
 [
 "Q035_3_a.mp3",
 "Question 35.3 années",
-"Question 35 partie 3. Ergothérapie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans et plusse. Je ne sais plus."
+"Question 35 partie 3. Ergothérapie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
 ],
 [
 "Q035_3_b.mp3",
@@ -232,7 +232,7 @@
 [
 "Q035_4_a.mp3",
 "Question 35.4 années",
-"Question 35 partie 4. Orthoptie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans et plusse. Je ne sais plus."
+"Question 35 partie 4. Orthoptie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
 ],
 [
 "Q035_4_b.mp3",
@@ -247,7 +247,7 @@
 [
 "Q035_5_a.mp3",
 "Question 35.5 années",
-"Question 35 partie 5. Psychologue : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans et plusse. Je ne sais plus."
+"Question 35 partie 5. Psychologue : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
 ],
 [
 "Q035_5_b.mp3",
@@ -262,7 +262,7 @@
 [
 "Q035_6_a.mp3",
 "Question 35.6 années",
-"Question 35 partie 6. Graphothérapie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans et plusse. Je ne sais plus."
+"Question 35 partie 6. Graphothérapie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
 ],
 [
 "Q035_6_b.mp3",
@@ -277,7 +277,7 @@
 [
 "Q035_7_a.mp3",
 "Question 35.7 années",
-"Question 35 partie 7. Soutien scolaire, aide aux devoirs : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans et plusse. Je ne sais plus."
+"Question 35 partie 7. Soutien scolaire, aide aux devoirs : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
 ],
 [
 "Q035_7_b.mp3",
@@ -297,7 +297,7 @@
 [
 "Q035_8_a.mp3",
 "Question 35.8 années",
-"Question 35 partie 8. Pour cette autre discipline : pendant combien d'années? Pas d'autre discipline. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans et plusse. Je ne sais plus."
+"Question 35 partie 8. Pour cette autre discipline : pendant combien d'années? Pas d'autre discipline. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
 ],
 [
 "Q035_8_b.mp3",
@@ -462,7 +462,7 @@
 [
 "Q040.mp3",
 "Question 40",
-"Question 40. Si vous avez dû renoncer à un ou plusieurs accompagnements : pour quelles raisons? Plusieurs réponses possibles. Trop cher. Délai d'attente trop long. Trop loin, ou horaires impossibles. L'enfant ne voulait plus y aller. Non concerné. Autre."
+"Question 40. Si vous avez dû renoncer à un ou plusieurs accompagnements : pour quelles raisons? Plusieurs réponses possibles. Trop cher. Délai d'attente trop long. Trop loin, ou horaires impossibles. Mon enfant ne voulait plus y aller. Non concerné. Autre."
 ],
 [
 "Q041.mp3",
@@ -472,7 +472,7 @@
 [
 "Q041_1_a.mp3",
 "41.1 fois",
-"Partie D. Les bilans. On parle toujours de l'enfant qui a vu le plus de professionnels différents. Question 41. Pour chaque bilan que votre enfant a passé, remplissez sa ligne. Pour chaque ligne, il y a 3 questions. Question 41 partie une. Bilan orthophonique : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan orthophonique. Une fois. 2 fois. 3 fois ou plusse."
+"Partie D. Les bilans. On parle toujours de l'enfant qui a vu le plus de professionnels. Question 41. Pour chaque bilan que votre enfant a passé, répondez aux 3 questions. Question 41 partie une. Bilan orthophonique : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan orthophonique. Une fois. 2 fois. 3 fois ou plusse."
 ],
 [
 "Q041_1_b.mp3",
@@ -642,12 +642,12 @@
 [
 "Q054.mp3",
 "Question 54",
-"Question 54. Combien de temps votre enfant quittait la classe, de la sortie au retour, trajet et attente compris? Moins de 45 minutes. Entre 45 minutes et une heure. Entre une heure et une heure 30. Entre une heure 30 et 2 heures. Plus de 2 heures. Je ne sais plus. Non concerné."
+"Question 54. Pendant combien de temps votre enfant quittait-il la classe, de la sortie au retour, trajet et attente compris? Moins de 45 minutes. Entre 45 minutes et une heure. Entre une heure et une heure 30. Entre une heure 30 et 2 heures. Plus de 2 heures. Je ne sais plus. Non concerné."
 ],
 [
 "Q055.mp3",
 "Question 55",
-"Question 55. À quelle heure votre enfant quittait l'école, le collège ou le lycée? Plusieurs réponses possibles. 8 heures 30. 9 heures. 9 heures 30. 10 heures. 10 heures 30. 11 heures. 11 heures 30. Sur la pause du midi. 13 heures 30. 14 heures. 14 heures 30. 15 heures. 15 heures 30. 16 heures. Je ne sais plus exactement, c'était le matin. Je ne sais plus exactement, c'était l'après-midi. Non concerné."
+"Question 55. À quelle heure votre enfant quittait-il l'école, le collège ou le lycée? Plusieurs réponses possibles. 8 heures 30. 9 heures. 9 heures 30. 10 heures. 10 heures 30. 11 heures. 11 heures 30. Sur la pause du midi. 13 heures 30. 14 heures. 14 heures 30. 15 heures. 15 heures 30. 16 heures. Je ne sais plus exactement, c'était le matin. Je ne sais plus exactement, c'était l'après-midi. Non concerné."
 ],
 [
 "Q056.mp3",
@@ -777,7 +777,7 @@
 [
 "Q080.mp3",
 "Question 80",
-"Partie H. Le coût total. Question 80. À votre avis, combien ce parcours vous coûtait-il par an, tout compris? Une fourchette suffit. Moins de 500 €. Entre 500 et 1000 €. Entre 1001 et 2000 €. Entre 2001 et 4000 €. Plus de 4000 €. Je ne sais pas."
+"Partie H. Le coût total. Question 80. À votre avis, combien ce parcours vous coûtait-il par an, tout compris? Une fourchette suffit. 500 € ou moins. Entre 501 et 1000 €. Entre 1001 et 2000 €. Entre 2001 et 4000 €. Plus de 4000 €. Je ne sais pas."
 ],
 [
 "Encadre_avant_Q081.mp3",
@@ -787,7 +787,7 @@
 [
 "Q081.mp3",
 "Question 81 (tableau)",
-"Question 81. Pour chaque ligne : votre enfant en a-t-il bénéficié, et était-ce important? Une seule case par ligne. Ligne une. Des séances régulières, chaque semaine. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 2. Des séances en petit groupe, avec d'autres enfants qui ont les mêmes difficultés. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 3. Tous les bilans faits au même endroit. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 4. Les résultats de tous les bilans expliqués par une seule personne, en une seule fois. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 5. Une explication donnée à votre enfant lui-même, sur son trouble et sa façon d'apprendre. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 6. Du matériel adapté prêté, au lieu de devoir l'acheter. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 7. Quelqu'un qui lui apprend à se servir de ce matériel. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 8. De l'aide aux devoirs par quelqu'un qui connaît son trouble. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 9. Quelqu'un qui lui apprend des méthodes de travail adaptées à sa façon d'apprendre. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 10. Quelqu'un qui l'emmène de l'école, du collège ou du lycée à ses séances et le ramène, à votre place. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 11. Une seule personne qui organise tout le suivi pour vous. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé."
+"Question 81. Pour chaque ligne : votre enfant en a-t-il bénéficié, et était-ce important? Une seule case par ligne. Ligne une. Des séances régulières, chaque semaine. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 2. Des séances en petit groupe, avec d'autres enfants qui ont les mêmes difficultés. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 3. Tous les bilans faits au même endroit. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 4. Les résultats de tous les bilans expliqués par une seule personne, en une seule fois. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 5. Une explication donnée à votre enfant lui-même, sur son trouble et sa façon d'apprendre. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 6. Du matériel adapté prêté, au lieu de devoir l'acheter. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 7. Quelqu'un qui lui apprend à se servir de ce matériel. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 8. De l'aide aux devoirs par quelqu'un qui connaît son trouble. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 9. Quelqu'un qui lui apprend des méthodes de travail adaptées à sa façon d'apprendre. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 10. Quelqu'un qui fait les trajets entre l'école, le collège ou le lycée et ses séances, à votre place. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 11. Une seule personne qui organise tout le suivi pour vous. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé."
 ],
 [
 "Q082.mp3",
@@ -797,7 +797,7 @@
 [
 "Q083.mp3",
 "Question 83 (tableau)",
-"Partie J. Ce que vous auriez voulu, pour vous, parents. Question 83. Pour chaque ligne : est-ce que cela vous aurait aidé, vous, en tant que parent? Une seule case par ligne. Ligne une. Une explication simple de la différence de votre enfant, et de ce qu'elle change au quotidien. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 2. Un espace de soutien pour vous : être écouté, rencontrer d'autres parents. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 3. Des conseils pour le soir pour éviter les tensions. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 4. Un retour après chaque séance, plutôt qu'un seul compte rendu par an. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 5. Un retour régulier, par exemple toutes les 3 ou 4 séances, plutôt qu'à chaque séance ou une seule fois à la fin. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 6. Une seule personne référente, qui connaît tout le dossier et fait le lien avec les institutions à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 7. Une personne référente qui monte et suit le dossier auprès de la maison départementale des personnes handicapées à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 8. Les rendez-vous de tous vos enfants concernés au même moment, au même endroit. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 9. Le coût total de l'année annoncé à l'avance. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé."
+"Partie J. Ce que vous auriez voulu, pour vous, parents. Question 83. Pour chaque ligne : est-ce que cela vous aurait aidé, vous, en tant que parent? Une seule case par ligne. Ligne une. Une explication simple de la différence de votre enfant, et de ce qu'elle change au quotidien. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 2. Un espace de soutien pour vous : être écouté, rencontrer d'autres parents. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 3. Des conseils pour le soir pour éviter les tensions. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 4. Un retour après chaque séance, plutôt qu'un seul compte rendu par an. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 5. Un retour régulier, par exemple toutes les 3 ou 4 séances, plutôt qu'à chaque séance ou une seule fois à la fin. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 6. Une seule personne référente, qui connaît tout le dossier et fait le lien avec les administrations à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 7. Une personne référente qui monte et suit le dossier auprès de la maison départementale des personnes handicapées à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 8. Les rendez-vous de tous vos enfants concernés au même moment, au même endroit. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 9. Le coût total de l'année annoncé à l'avance. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé."
 ],
 [
 "Q084.mp3",
@@ -817,7 +817,7 @@
 [
 "Q087.mp3",
 "Question 87",
-"Partie L. Ce qui compte le plus pour vous, et à quel prix? Question 87. Dans cette liste, quels sont les 3 qui auraient compté le plus pour vous? 3 réponses. Avoir des séances régulières, toutes les semaines. Passer tous les bilans au même endroit et au même moment. Avoir les résultats des bilans en une seule fois, avec leur explication. Avoir une seule personne référente, qui connaît votre dossier et fait le lien avec l'école, le collège ou le lycée et les administrations. Avoir une personne qui assure les trajets entre l'école, le collège ou le lycée et les séances, à votre place. Avoir des séances sur le temps scolaire. Avoir du matériel prêté au lieu de devoir vous équiper d'un coup. Avoir une personne qui apprend à votre enfant à se servir de son matériel adapté. Avoir une aide aux devoirs assurée par un professionnel qui maîtrise les conséquences du trouble de votre enfant. Avoir un espace de soutien pour vous, parents. Connaître par avance le coût annuel du suivi de votre enfant."
+"Partie L. Ce qui compte le plus pour vous, et à quel prix? Question 87. Dans cette liste, quels sont les 3 qui auraient compté le plus pour vous? 3 réponses. Avoir des séances régulières, chaque semaine. Passer tous les bilans au même endroit et au même moment. Avoir les résultats des bilans en une seule fois, avec leur explication. Avoir une seule personne référente, qui connaît votre dossier et fait le lien avec l'école, le collège ou le lycée et les administrations. Avoir une personne qui assure les trajets entre l'école, le collège ou le lycée et les séances, à votre place. Avoir des séances sur le temps scolaire. Avoir du matériel prêté au lieu de devoir vous équiper d'un coup. Avoir une personne qui apprend à votre enfant à se servir de son matériel adapté. Avoir de l'aide aux devoirs par quelqu'un qui connaît le trouble de votre enfant. Avoir un espace de soutien pour vous, parents. Connaître par avance le coût annuel du suivi de votre enfant."
 ],
 [
 "Q087b_question_du_prix.mp3",
@@ -837,7 +837,7 @@
 [
 "Service_1_avant_Q090.mp3",
 "Présentation du service 1",
-"Partie M. 3 choses qui n'existent pas. Voici maintenant 3 services, que personne ne propose aujourd'hui, et que j'aimerais mettre en place. Votre avis m'est essentiel. Pour chacun de ces services, dites-nous combien vous auriez été prêt à payer par mois. Premier service : on s'occupe des trajets! Si votre enfant avait été pris en charge sur le temps scolaire, une personne référente l'aurait accompagné, avec 2 ou 3 camarades de son établissement ou d'un autre, eux aussi suivis au centre, dans la navette du centre. Soit tôt le matin : vous auriez déposé votre enfant au centre, son référent aurait pris le relais. Après la séance, la navette aurait assuré le retour à l'école, au collège ou au lycée. Soit en cours de journée : la navette et son référent seraient venus chercher votre enfant à l'école, au collège ou au lycée, l'auraient amené au centre, et auraient assuré le retour en classe après la séance. Soit en fin de journée : la navette et son référent seraient venus chercher votre enfant à l'école, au collège ou au lycée et l'auraient amené au centre. Et vous seriez passé au centre après la séance."
+"Partie M. 3 choses qui n'existent pas encore. Voici maintenant 3 services, que personne ne propose aujourd'hui, et que j'aimerais mettre en place. Votre avis m'est essentiel. Pour chacun de ces services, dites-nous combien vous auriez été prêt à payer par mois. Premier service : on s'occupe des trajets! Si votre enfant avait été pris en charge sur le temps scolaire, une personne référente l'aurait accompagné, avec 2 ou 3 camarades de son établissement ou d'un autre, eux aussi suivis au centre, dans la navette du centre. Soit tôt le matin : vous auriez déposé votre enfant au centre, la personne référente aurait pris le relais. Après la séance, la navette aurait assuré le retour à l'école, au collège ou au lycée. Soit en cours de journée : la navette et la personne référente seraient venues chercher votre enfant à l'école, au collège ou au lycée, l'auraient amené au centre, et auraient assuré le retour en classe après la séance. Soit en fin de journée : la navette et la personne référente seraient venues chercher votre enfant à l'école, au collège ou au lycée et l'auraient amené au centre. Et vous seriez passé au centre après la séance."
 ],
 [
 "Q090.mp3",
@@ -857,7 +857,7 @@
 [
 "Service_2_avant_Q093.mp3",
 "Présentation du service 2",
-"Deuxième service : l'information post séance. Le soir de chaque séance, vous auriez reçu un message de l'équipe vous indiquant ce que votre enfant a travaillé, et vous proposant 2 ou 3 activités simples à faire ensemble à la maison, les jours suivants, pour fixer ce qui a été appris. En tout, cela vous aurait pris environ 10 minutes."
+"Deuxième service : l'information après la séance. Le soir de chaque séance, vous auriez reçu un message de l'équipe vous indiquant ce que votre enfant a travaillé, et vous proposant 2 ou 3 activités simples à faire ensemble à la maison, les jours suivants, pour fixer ce qui a été appris. En tout, cela vous aurait pris environ 10 minutes."
 ],
 [
 "Q093.mp3",
@@ -872,7 +872,7 @@
 [
 "Q095.mp3",
 "Question 95",
-"Question 95. Ces conseils, les auriez-vous mis en place? Tous les soirs. Quelques fois par semaine. Le week-end. Franchement, non."
+"Question 95. Ces activités, les auriez-vous faites avec votre enfant? Tous les soirs. Quelques fois par semaine. Le week-end. Franchement, non."
 ],
 [
 "Q096.mp3",
@@ -887,7 +887,7 @@
 [
 "Service_3_avant_Q098.mp3",
 "Présentation du service 3",
-"Troisième service : quelqu'un s'occupe de tout le dossier à votre place. Un référent, qui connaît votre enfant et son dossier, se serait occupé de toute la coordination entre les professionnels paramédicaux, les institutions et vous. Il vous aurait représenté aux réunions, aurait monté vos dossiers administratifs pour vous. Et vous, vous n'auriez eu qu'une seule personne référente pour toute la gestion des suivis de votre enfant."
+"Troisième service : quelqu'un s'occupe de tout le dossier à votre place. Une personne référente, qui connaît votre enfant et son dossier, se serait occupée de toute la coordination entre les professionnels, les administrations et vous. Elle vous aurait représenté aux réunions et aurait monté vos dossiers administratifs à votre place. Vous n'auriez eu qu'un seul contact pour tout le suivi de votre enfant."
 ],
 [
 "Q098.mp3",
@@ -912,26 +912,26 @@
 [
 "Fin_1.mp3",
 "Autorisation 1",
-"Ultimes questions d'autorisation. Acceptez-vous de relayer le second questionnaire auprès des familles de votre réseau, qui vivent cela aujourd'hui? Oui, à quelques familles. Oui, largement, j'en connais beaucoup. Non."
+"Ultimes questions d'autorisation. Acceptez-vous de relayer le deuxième questionnaire auprès des familles de votre réseau, qui vivent cela aujourd'hui? Oui, à quelques familles. Oui, largement, j'en connais beaucoup. Non."
 ],
 [
 "Fin_2.mp3",
 "Autorisation 2",
-"M'autorisez-vous à vous citer pour la dernière partie, vos mots sur vos maux? Oui, de manière anonyme. Oui, avec mon prénom. Non, cela reste qu'entre nous deux."
+"M'autorisez-vous à vous citer pour la dernière partie, vos mots sur vos maux? Oui, de manière anonyme. Oui, avec mon prénom. Non, cela reste entre nous deux."
 ],
 [
 "Fin_3.mp3",
 "Autorisation 3",
-"Souhaitez-vous être tenu informé sur l'ouverture du centre? Oui. Non. Si oui, indiquez votre prénom et votre adresse imèle."
+"Souhaitez-vous être tenu informé de l'ouverture du centre? Oui. Non. Si oui, indiquez votre prénom et votre adresse imèle."
 ],
 [
 "Fin_4.mp3",
 "Autorisation 4",
-"Souhaitez-vous y prendre activement part, comités d'usager, association, groupes de parents? Oui. Peut-être. Non."
+"Souhaitez-vous y prendre activement part, comités d'usagers, association, groupes de parents? Oui. Peut-être. Non."
 ],
 [
 "Fin_remerciements.mp3",
 "Mot de fin",
-"Encore merci pour votre retour, et le temps que vous m'avez consacré. Je vous souhaite de douces fêtes de fin d'année, sans oublier le coucou à votre grand de ma part. Madame Tiéfine."
+"Encore merci pour vos réponses et pour le temps que vous m'avez consacré. Je vous souhaite de douces fêtes de fin d'année, sans oublier le coucou à votre grand de ma part. Madame Tiéfine."
 ]
 ]
