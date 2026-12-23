@@ -1,937 +1,937 @@
 [
-[
-"00_consentement.mp3",
-"Case de consentement",
-"En cochant cette case, vous acceptez que vos réponses soient utilisées uniquement par Madame Tiéfine pour préparer son projet de Centre té esse elle a 78. Cochez la case pour commencer."
-],
-[
-"Q001.mp3",
-"Question 1",
-"Partie A. Votre foyer. Question 1. Combien d'enfants avez-vous? 1. 2. 3. 4. 5 ou plusse."
-],
-[
-"Q002.mp3",
-"Question 2",
-"Question 2. Combien d'entre eux ont eu des difficultés d'apprentissage, diagnostiquées ou non? 1. 2. 3. 4 ou plusse."
-],
-[
-"Q003.mp3",
-"Question 3",
-"Question 3. Combien vivent encore chez vous? Aucun. 1. 2. 3. 4 ou plusse."
-],
-[
-"Q004.mp3",
-"Question 4",
-"Question 4. Si plusieurs de vos enfants ont été accompagnés, leurs rendez-vous étaient-ils regroupés, même jour, même lieu? Oui, le plus souvent. Parfois. Non, jamais. Je n'ai qu'un seul enfant concerné."
-],
-[
-"Q005.mp3",
-"Question 5",
-"Question 5. Pour vos autres enfants concernés, avez-vous repéré les signes plus tôt? Oui. Non. Je n'ai pas d'enfant plus jeune concerné."
-],
-[
-"Q006.mp3",
-"Question 6",
-"Question 6. Vous qui remplissez ce questionnaire, vous êtes: La mère. Le père. Une autre personne qui élève l'enfant."
-],
-[
-"Q007.mp3",
-"Question 7",
-"Question 7. Et vous-même, êtes-vous concerné par un trouble du langage et ou des apprentissages? Oui, diagnostiqué. Oui, jamais diagnostiqué mais reconnu. Non. Je ne sais pas."
-],
-[
-"Q008.mp3",
-"Question 8",
-"Question 8. L'autre parent de votre enfant est: La mère. Le père. Une autre personne qui élève l'enfant avec vous. Il n'y a pas d'autre parent."
-],
-[
-"Q009.mp3",
-"Question 9",
-"Question 9. Et cette personne, est-elle concernée par un trouble du langage et ou des apprentissages? Oui, diagnostiqué. Oui, jamais diagnostiqué mais reconnu. Non. Je ne sais pas. Il n'y a pas d'autre parent."
-],
-[
-"Q010.mp3",
-"Question 10",
-"Question 10. Si un deuxième enfant a été accompagné : dans quelles disciplines? Plusieurs réponses possibles. Orthophonie. Psychomotricité. Ergothérapie. Psychologue. Orthoptie. Graphothérapie. Soutien scolaire. Non concerné, pas d'autre enfant accompagné. Autre."
-],
-[
-"Q011.mp3",
-"Question 11",
-"Question 11. Finalement, pour votre deuxième enfant accompagné, son accompagnement a été : Plus léger que celui du premier ou de la première. À peu près équivalent. Plus lourd. Non concerné, pas d'autre enfant accompagné."
-],
-[
-"Q012.mp3",
-"Question 12",
-"Question 12. Qu'est-ce que cela impliquait pour vos trajets? Le même déplacement servait aux deux. Il fallait doubler les déplacements. Les deux, selon les périodes. Non concerné, pas d'autre enfant accompagné."
-],
-[
-"Q013.mp3",
-"Question 13",
-"Question 13. Pour ce deuxième enfant, quelle était la discipline la plus suivie? Orthophonie. Psychomotricité. Ergothérapie. Orthoptie. Psychologue. Graphothérapie. Soutien scolaire. Non concerné, pas d'autre enfant accompagné. Autre."
-],
-[
-"Q014.mp3",
-"Question 14",
-"Question 14. Pour ce deuxième enfant, quel était votre reste à charge par séance dans cette discipline, après remboursements de la Sécurité sociale et de votre mutuelle? 0 euro. Moins de 30 €. Entre 30 et 60 €. Plus de 60 €. Je ne sais plus. Non concerné, pas d'autre enfant accompagné."
-],
-[
-"Encadre_avant_Q015.mp3",
-"Encadré « Pour la suite »",
-"Pour la suite. La suite du questionnaire porte sur un seul de vos enfants: celui qui a vu le plus de professionnels. Si 2 sont à égalité, prenez l'aîné. Plus loin, nous reviendrons sur les autres enfants."
-],
-[
-"Q015.mp3",
-"Question 15",
-"Partie B. Cet enfant, et son calendrier. Question 15. Quel âge a aujourd'hui votre enfant, celui qui a vu le plus de professionnels? 15 ans ou moins. 16 ou 17 ans. 18 ou 19 ans. 20 ans ou plusse."
-],
-[
-"Q016.mp3",
-"Question 16",
-"Question 16. Quel était son âge lors de vos premières inquiétudes? Avant 3 ans. Entre 3 et 5 ans, maternelle. 6 ou 7 ans, cé pé, cé euh 1. 8 ou 9 ans, cé euh 2, cé èm 1. 10 ou 11 ans, cé èm 2, sixième. 12 ans ou plusse. Je ne sais plus."
-],
-[
-"Q017.mp3",
-"Question 17",
-"Question 17. Quel était son âge au diagnostic? Avant 3 ans. Entre 3 et 5 ans, maternelle. 6 ou 7 ans, cé pé, cé euh 1. 8 ou 9 ans, cé euh 2, cé èm 1. 10 ou 11 ans, cé èm 2, sixième. 12 ans ou plusse. Je ne sais plus. Jamais diagnostiqué."
-],
-[
-"Q018.mp3",
-"Question 18",
-"Question 18. Quel était son âge au début de la première prise en charge? Avant 3 ans. Entre 3 et 5 ans, maternelle. 6 ou 7 ans, cé pé, cé euh 1. 8 ou 9 ans, cé euh 2, cé èm 1. 10 ou 11 ans, cé èm 2, sixième. 12 ans ou plusse. Je ne sais plus."
-],
-[
-"Q019.mp3",
-"Question 19",
-"Question 19. Au total, combien d'années a duré son accompagnement? Moins de 2 ans. 2 ou 3 ans. 4 ou 5 ans. Entre 6 et 8 ans. Plus de 8 ans."
-],
-[
-"Q020.mp3",
-"Question 20",
-"Question 20. Aujourd'hui, que fait votre enfant? Au lycée. En études. En apprentissage. En emploi. Sans activité pour le moment. Autre."
-],
-[
-"Q021.mp3",
-"Question 21",
-"Question 21. Aujourd'hui, où en est son accompagnement? Il se poursuit encore. Il s'est arrêté avant la fin de ce qui était prévu. Il est terminé depuis moins d'un an. Il est terminé depuis 1 ou 2 ans. Il est terminé depuis 3 ans ou plusse."
-],
-[
-"Q022.mp3",
-"Question 22",
-"Question 22. Quels troubles avaient été identifiés? Plusieurs réponses possibles. Dyslexie. Dysorthographie. Dyscalculie. Dyspraxie, trouble développemental de la coordination. Dysphasie. Trouble du déficit de l'attention, avec ou sans hyperactivité. Haut potentiel. Difficultés réelles mais jamais diagnostiquées. Autre."
-],
-[
-"Q023.mp3",
-"Question 23",
-"Question 23. Qui a alerté en premier? Vous. Son enseignante ou son enseignant. Le médecin. Un autre professionnel de santé. Votre enfant. Autre."
-],
-[
-"Q024.mp3",
-"Question 24",
-"Question 24. Comment avez-vous trouvé les professionnels qui ont suivi votre enfant? Plusieurs réponses possibles. Par l'école, le collège ou le lycée, une enseignante ou un enseignant. Par le médecin traitant ou le pédiatre. Par le médecin scolaire ou la protection maternelle et infantile. Par une autre famille, le bouche-à-oreille. Par une association de familles. Par internet, un annuaire, les réseaux sociaux. Par une plateforme de coordination et d'orientation, ou un centre de référence des troubles du langage et des apprentissages. Par l'hôpital. Autre."
-],
-[
-"Q025.mp3",
-"Question 25",
-"Question 25. Parmi ces professionnels, comment aviez-vous trouvé celui ou celle en qui vous aviez le plus confiance? Par l'école, le collège ou le lycée. Par un médecin. Par une autre famille. Par une association. Par internet. Par une plateforme de coordination et d'orientation, un centre de référence des troubles du langage et des apprentissages, ou l'hôpital. Autre."
-],
-[
-"Q026.mp3",
-"Question 26",
-"Question 26. Quels sont les aménagements scolaires obtenus? Plusieurs réponses possibles. Aucun. Un programme personnalisé de réussite éducative. Un plan d'accompagnement personnalisé. Un projet personnalisé de scolarisation, avec la maison départementale des personnes handicapées. Autre."
-],
-[
-"Q027.mp3",
-"Question 27",
-"Question 27. Quel était son âge lorsque vous les avez obtenus? Avant 3 ans. Entre 3 et 5 ans, maternelle. 6 ou 7 ans, cé pé, cé euh 1. 8 ou 9 ans, cé euh 2, cé èm 1. 10 ou 11 ans, cé èm 2, sixième. 12 ans ou plusse. Je ne sais plus. Nous n'en avons obtenu aucun."
-],
-[
-"Q028.mp3",
-"Question 28",
-"Question 28. Et ont-ils été réellement appliqués? Oui. En partie. Non. Nous n'en avons obtenu aucun."
-],
-[
-"Q029.mp3",
-"Question 29",
-"Partie B bis. Avant la première prise en charge. Question 29. Au début de la première prise en charge, un bilan avait-il déjà été fait? Non, le bilan a été fait au début de la prise en charge. Oui, fait quelques mois avant. Oui, fait plus d'un an avant. Je ne sais plus."
-],
-[
-"Q030.mp3",
-"Question 30",
-"Question 30. Avez-vous changé de professionnel dans une même discipline en cours de parcours? Non. Oui, une fois. Oui, plusieurs fois."
-],
-[
-"Q031.mp3",
-"Question 31",
-"Question 31. Si oui, un nouveau bilan a-t-il été fait? Oui, un bilan complet. Oui, un bilan plus court. Non, le bilan existant a été repris. Je ne sais plus. Nous n'avons pas changé de professionnel."
-],
-[
-"Q032.mp3",
-"Question 32",
-"Question 32. Si un centre comme celui-ci avait existé, à quel moment auriez-vous voulu y entrer? Dès les premières inquiétudes, avant tout bilan. Après le diagnostic, avant tout suivi. En cours de suivi. Nous n'y serions pas allés."
-],
-[
-"Q033.mp3",
-"Question 33",
-"Question 33. Et vous y seriez venus pour: Tout le parcours au même endroit. Un soin précis, en gardant les autres professionnels. Un bilan seulement. Je ne sais pas. Nous n'y serions pas allés."
-],
-[
-"Q034.mp3",
-"Question 34",
-"Question 34. Y a-t-il un professionnel que vous auriez tenu à garder de votre côté? Non. Orthophonie. Psychomotricité. Ergothérapie. Orthoptie. Psychologue. Graphothérapie. Soutien scolaire. Autre."
-],
-[
-"Q035.mp3",
-"Question 35 (tableau)",
-"Passons aux choses sérieuses, c'est la partie la plus dense, tenez bon! Partie C. Les séances: ce que vous avez payé, et ce que cela valait vraiment pour vous. Question 35. Pour chaque discipline que votre enfant a suivie, remplissez sa ligne. Pour chaque ligne, il y a 3 questions."
-],
-[
-"Q035_1_a.mp3",
-"Question 35.1 années",
-"Passons aux choses sérieuses, c'est la partie la plus dense, tenez bon! Partie C. Les séances: ce que vous avez payé, et ce que cela valait vraiment pour vous. Question 35. Pour chaque discipline que votre enfant a suivie, répondez aux 3 questions. Question 35 partie une. Orthophonie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
-],
-[
-"Q035_1_b.mp3",
-"Question 35.1 séances",
-"Question 35 partie une. Orthophonie : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_1_c.mp3",
-"Question 35.1 reste à charge",
-"Question 35 partie une. Orthophonie : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_2_a.mp3",
-"Question 35.2 années",
-"Question 35 partie 2. Psychomotricité : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
-],
-[
-"Q035_2_b.mp3",
-"Question 35.2 séances",
-"Question 35 partie 2. Psychomotricité : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_2_c.mp3",
-"Question 35.2 reste à charge",
-"Question 35 partie 2. Psychomotricité : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_3_a.mp3",
-"Question 35.3 années",
-"Question 35 partie 3. Ergothérapie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
-],
-[
-"Q035_3_b.mp3",
-"Question 35.3 séances",
-"Question 35 partie 3. Ergothérapie : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_3_c.mp3",
-"Question 35.3 reste à charge",
-"Question 35 partie 3. Ergothérapie : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_4_a.mp3",
-"Question 35.4 années",
-"Question 35 partie 4. Orthoptie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
-],
-[
-"Q035_4_b.mp3",
-"Question 35.4 séances",
-"Question 35 partie 4. Orthoptie : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_4_c.mp3",
-"Question 35.4 reste à charge",
-"Question 35 partie 4. Orthoptie : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_5_a.mp3",
-"Question 35.5 années",
-"Question 35 partie 5. Psychologue : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
-],
-[
-"Q035_5_b.mp3",
-"Question 35.5 séances",
-"Question 35 partie 5. Psychologue : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_5_c.mp3",
-"Question 35.5 reste à charge",
-"Question 35 partie 5. Psychologue : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_6_a.mp3",
-"Question 35.6 années",
-"Question 35 partie 6. Graphothérapie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
-],
-[
-"Q035_6_b.mp3",
-"Question 35.6 séances",
-"Question 35 partie 6. Graphothérapie : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_6_c.mp3",
-"Question 35.6 reste à charge",
-"Question 35 partie 6. Graphothérapie : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_7_a.mp3",
-"Question 35.7 années",
-"Question 35 partie 7. Soutien scolaire, aide aux devoirs : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
-],
-[
-"Q035_7_b.mp3",
-"Question 35.7 séances",
-"Question 35 partie 7. Soutien scolaire, aide aux devoirs : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_7_c.mp3",
-"Question 35.7 reste à charge",
-"Question 35 partie 7. Soutien scolaire, aide aux devoirs : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_8_0.mp3",
-"Question 35.8 laquelle",
-"Question 35 partie 8. Votre enfant a-t-il suivi une autre discipline, non citée au-dessus? Si oui, laquelle? Écrivez son nom. Cette réponse est facultative."
-],
-[
-"Q035_8_a.mp3",
-"Question 35.8 années",
-"Question 35 partie 8. Pour cette autre discipline : pendant combien d'années? Pas d'autre discipline. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
-],
-[
-"Q035_8_b.mp3",
-"Question 35.8 séances",
-"Question 35 partie 8. Pour cette autre discipline : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Pas d'autre discipline."
-],
-[
-"Q035_8_c.mp3",
-"Question 35.8 reste à charge",
-"Question 35 partie 8. Pour cette autre discipline : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Pas d'autre discipline."
-],
-[
-"Q035_1_1_annees.mp3",
-"Question 35.1 années",
-"Question 35 point 1. Orthophonie: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
-],
-[
-"Q035_1_2_seances.mp3",
-"Question 35.1 séances",
-"Question 35 point 1. Orthophonie: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_1_3_reste.mp3",
-"Question 35.1 reste à charge",
-"Question 35 point 1. Orthophonie: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_2_1_annees.mp3",
-"Question 35.2 années",
-"Question 35 point 2. Psychomotricité: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
-],
-[
-"Q035_2_2_seances.mp3",
-"Question 35.2 séances",
-"Question 35 point 2. Psychomotricité: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_2_3_reste.mp3",
-"Question 35.2 reste à charge",
-"Question 35 point 2. Psychomotricité: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_3_1_annees.mp3",
-"Question 35.3 années",
-"Question 35 point 3. Ergothérapie: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
-],
-[
-"Q035_3_2_seances.mp3",
-"Question 35.3 séances",
-"Question 35 point 3. Ergothérapie: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_3_3_reste.mp3",
-"Question 35.3 reste à charge",
-"Question 35 point 3. Ergothérapie: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_4_1_annees.mp3",
-"Question 35.4 années",
-"Question 35 point 4. Orthoptie: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
-],
-[
-"Q035_4_2_seances.mp3",
-"Question 35.4 séances",
-"Question 35 point 4. Orthoptie: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_4_3_reste.mp3",
-"Question 35.4 reste à charge",
-"Question 35 point 4. Orthoptie: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_5_1_annees.mp3",
-"Question 35.5 années",
-"Question 35 point 5. Psychologue: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
-],
-[
-"Q035_5_2_seances.mp3",
-"Question 35.5 séances",
-"Question 35 point 5. Psychologue: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_5_3_reste.mp3",
-"Question 35.5 reste à charge",
-"Question 35 point 5. Psychologue: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_6_1_annees.mp3",
-"Question 35.6 années",
-"Question 35 point 6. Graphothérapie: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
-],
-[
-"Q035_6_2_seances.mp3",
-"Question 35.6 séances",
-"Question 35 point 6. Graphothérapie: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_6_3_reste.mp3",
-"Question 35.6 reste à charge",
-"Question 35 point 6. Graphothérapie: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_7_1_annees.mp3",
-"Question 35.7 années",
-"Question 35 point 7. Soutien scolaire, aide aux devoirs: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
-],
-[
-"Q035_7_2_seances.mp3",
-"Question 35.7 séances",
-"Question 35 point 7. Soutien scolaire, aide aux devoirs: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_7_3_reste.mp3",
-"Question 35.7 reste à charge",
-"Question 35 point 7. Soutien scolaire, aide aux devoirs: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q035_8_0_laquelle.mp3",
-"Question 35.8 laquelle",
-"Question 35 point 8. Autre discipline: laquelle? Écrivez son nom."
-],
-[
-"Q035_8_1_annees.mp3",
-"Question 35.8 années",
-"Question 35 point 8. Autre: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
-],
-[
-"Q035_8_2_seances.mp3",
-"Question 35.8 séances",
-"Question 35 point 8. Autre: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
-],
-[
-"Q035_8_3_reste.mp3",
-"Question 35.8 reste à charge",
-"Question 35 point 8. Autre: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
-],
-[
-"Q036.mp3",
-"Question 36",
-"Question 36. Parmi ces suivis, lesquels vous ont coûté plus cher que ce qu'ils ont réellement apporté à votre enfant? Plusieurs réponses possibles. Aucun, ils valaient tous leur coût. L'orthophonie. La psychomotricité. L'ergothérapie. L'orthoptie. Le psychologue. La graphothérapie. Le soutien scolaire. Un autre."
-],
-[
-"Q037.mp3",
-"Question 37",
-"Question 37. Pensez au suivi qui vous a le plus déçu: pour quelles raisons? Plusieurs réponses possibles. Trop cher pour ce que c'était. Pas assez de résultats. Trop loin. Horaires impossibles. Professionnel pas à l'écoute. Pas coordonné avec le reste de la prise en charge. Pas d'explications, pas de compte rendu. Aucun suivi ne m'a déçu. Autre."
-],
-[
-"Q038.mp3",
-"Question 38",
-"Question 38. Et quand vous avez cherché ces professionnels: combien de temps avez-vous attendu avant le premier rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Entre 7 mois et un an. Plus d'un an. Je ne sais plus."
-],
-[
-"Q039_1.mp3",
-"Question 39.1",
-"Question 39 partie une. Avez-vous dû renoncer à un accompagnement dont votre enfant avait besoin? Oui. Non. Je ne sais plus."
-],
-[
-"Q039.mp3",
-"Question 39",
-"Question 39 partie 2. Si oui, auxquels? Plusieurs réponses possibles. L'orthophonie. La psychomotricité. L'ergothérapie. L'orthoptie. Le psychologue. La graphothérapie. Le soutien scolaire. Non concerné. Un autre : si vous cochez un autre, écrivez lequel."
-],
-[
-"Q040.mp3",
-"Question 40",
-"Question 40. Si vous avez dû renoncer à un ou plusieurs accompagnements : pour quelles raisons? Plusieurs réponses possibles. Trop cher. Délai d'attente trop long. Trop loin, ou horaires impossibles. Mon enfant ne voulait plus y aller. Non concerné. Autre."
-],
-[
-"Q041.mp3",
-"Question 41 (tableau)",
-"Partie D. Les bilans. On parle toujours de l'enfant qui a vu le plus de professionnels différents. Question 41. Pour chaque bilan que votre enfant a passé, remplissez sa ligne. Pour chaque ligne, il y a 3 questions."
-],
-[
-"Q041_1_a.mp3",
-"41.1 fois",
-"Partie D. Les bilans. On parle toujours de l'enfant qui a vu le plus de professionnels. Question 41. Pour chaque bilan que votre enfant a passé, répondez aux 3 questions. Question 41 partie une. Bilan orthophonique : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan orthophonique. Une fois. 2 fois. 3 fois ou plusse."
-],
-[
-"Q041_1_b.mp3",
-"41.1 reste",
-"Question 41 partie une. Bilan orthophonique : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
-],
-[
-"Q041_1_c.mp3",
-"41.1 délai",
-"Question 41 partie une. Bilan orthophonique : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
-],
-[
-"Q041_2_a.mp3",
-"41.2 fois",
-"Question 41 partie 2. Bilan psychologique, quotient intellectuel, test de Wechsler : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan psychologique. Une fois. 2 fois. 3 fois ou plusse."
-],
-[
-"Q041_2_b.mp3",
-"41.2 reste",
-"Question 41 partie 2. Bilan psychologique, quotient intellectuel, test de Wechsler : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
-],
-[
-"Q041_2_c.mp3",
-"41.2 délai",
-"Question 41 partie 2. Bilan psychologique, quotient intellectuel, test de Wechsler : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
-],
-[
-"Q041_3_a.mp3",
-"41.3 fois",
-"Question 41 partie 3. Bilan psychomoteur ou ergothérapique : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan psychomoteur ou ergothérapique. Une fois. 2 fois. 3 fois ou plusse."
-],
-[
-"Q041_3_b.mp3",
-"41.3 reste",
-"Question 41 partie 3. Bilan psychomoteur ou ergothérapique : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
-],
-[
-"Q041_3_c.mp3",
-"41.3 délai",
-"Question 41 partie 3. Bilan psychomoteur ou ergothérapique : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
-],
-[
-"Q041_4_a.mp3",
-"41.4 fois",
-"Question 41 partie 4. Bilan orthoptique ou neurovisuel : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan orthoptique ou neurovisuel. Une fois. 2 fois. 3 fois ou plusse."
-],
-[
-"Q041_4_b.mp3",
-"41.4 reste",
-"Question 41 partie 4. Bilan orthoptique ou neurovisuel : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
-],
-[
-"Q041_4_c.mp3",
-"41.4 délai",
-"Question 41 partie 4. Bilan orthoptique ou neurovisuel : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
-],
-[
-"Q041_5_a.mp3",
-"41.5 fois",
-"Question 41 partie 5. Bilan neuropsychologique : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan neuropsychologique. Une fois. 2 fois. 3 fois ou plusse."
-],
-[
-"Q041_5_b.mp3",
-"41.5 reste",
-"Question 41 partie 5. Bilan neuropsychologique : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
-],
-[
-"Q041_5_c.mp3",
-"41.5 délai",
-"Question 41 partie 5. Bilan neuropsychologique : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
-],
-[
-"Q041_6_a.mp3",
-"41.6 fois",
-"Question 41 partie 6. Bilan en centre de référence, centre de référence des troubles du langage et des apprentissages, ou hôpital : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan en centre de référence des troubles du langage et des apprentissages, ou à l'hôpital. Une fois. 2 fois. 3 fois ou plusse."
-],
-[
-"Q041_6_b.mp3",
-"41.6 reste",
-"Question 41 partie 6. Bilan en centre de référence, centre de référence des troubles du langage et des apprentissages, ou hôpital : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
-],
-[
-"Q041_6_c.mp3",
-"41.6 délai",
-"Question 41 partie 6. Bilan en centre de référence, centre de référence des troubles du langage et des apprentissages, ou hôpital : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
-],
-[
-"Q041_7_0.mp3",
-"41.7 lequel",
-"Question 41 partie 7. Votre enfant a-t-il passé un autre bilan, non cité au-dessus? Si oui, lequel? Écrivez son nom. Cette réponse est facultative."
-],
-[
-"Q041_7_a.mp3",
-"41.7 fois",
-"Question 41 partie 7. Pour cet autre bilan : combien de fois votre enfant l'a-t-il passé? Pas d'autre bilan. Une fois. 2 fois. 3 fois ou plusse."
-],
-[
-"Q041_7_b.mp3",
-"41.7 reste",
-"Question 41 partie 7. Pour cet autre bilan : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Pas d'autre bilan."
-],
-[
-"Q041_7_c.mp3",
-"41.7 délai",
-"Question 41 partie 7. Pour cet autre bilan : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Pas d'autre bilan."
-],
-[
-"Q042.mp3",
-"Question 42",
-"Question 42. Parmi tous ces bilans, lesquels vous ont coûté plus cher que ce qu'ils ont réellement apporté à votre enfant? Plusieurs réponses possibles. Aucun, ils valaient tous leur coût. L'orthophonique. Le psychologique, quotient intellectuel, test de Wechsler. Le psychomoteur ou ergothérapique. L'orthoptique ou neurovisuel. Le neuropsychologique. Celui en centre de référence des troubles du langage et des apprentissages, ou à l'hôpital. Un autre."
-],
-[
-"Q043.mp3",
-"Question 43",
-"Question 43. Pensez au bilan qui vous a le plus déçu: pour quelles raisons? Plusieurs réponses possibles. Trop cher pour ce que c'était. Pas assez de résultats. Trop loin. Horaires impossibles. Professionnel pas à l'écoute. Pas coordonné avec le reste de la prise en charge. Pas d'explications, pas de compte rendu. Aucun bilan ne m'a déçu. Non concerné, mon enfant n'a passé aucun bilan. Autre."
-],
-[
-"Q044.mp3",
-"Question 44",
-"Question 44. Avez-vous reçu un document qui réunissait tous ces bilans et expliquait la situation de votre enfant dans son ensemble? Oui. Non, j'ai eu un compte rendu par professionnel, jamais de vue d'ensemble. Non, je n'ai presque rien eu par écrit. Non concerné, mon enfant a passé un seul bilan. Non concerné, mon enfant n'a passé aucun bilan. Je ne sais plus."
-],
-[
-"Q045.mp3",
-"Question 45",
-"Partie E. Les trajets. On s'intéresse maintenant à vos allers-retours vers la personne que votre enfant voyait le plus souvent. Question 45. Combien de kilomètres parcouriez-vous pour un aller-retour vers cette personne? Moins de 5 km. Entre 5 et 10 km. Entre 11 et 20 km. Entre 21 et 40 km. Plus de 40 km."
-],
-[
-"Q046.mp3",
-"Question 46",
-"Question 46. Combien de temps prenait un aller-retour vers cette personne, de la préparation au retour à la maison, attente comprise? Moins de 30 minutes. Entre 30 minutes et une heure. Entre une heure et une heure 30. Entre une heure 30 et 2 heures. Plus de 2 heures."
-],
-[
-"Q047.mp3",
-"Question 47",
-"Question 47. Combien d'allers-retours par semaine faisiez-vous vers cette personne? 1 aller-retour. 2 allers-retours. 3 allers-retours. 4 allers-retours ou plusse."
-],
-[
-"Q048.mp3",
-"Question 48",
-"Question 48. Et combien d'allers-retours par semaine faisiez-vous vers toutes les autres personnes qui suivaient votre enfant, en tout? Aucun. 1 aller-retour. 2 allers-retours. 3 allers-retours. 4 allers-retours ou plusse."
-],
-[
-"Q049.mp3",
-"Question 49",
-"Question 49. Quel temps de trajet maximum acceptiez-vous pour vous rendre chez un professionnel? Durée de l'aller seulement. Moins de 10 minutes. Entre 10 et 20 minutes. Entre 21 et 30 minutes. Entre 31 et 45 minutes. Plus de 45 minutes."
-],
-[
-"Q050.mp3",
-"Question 50",
-"Question 50. Comment faisiez-vous pour vous libérer et accompagner votre enfant à ses rendez-vous? Plusieurs réponses possibles. J'avais des horaires de travail aménagés. Je posais des jours de congé. Je suis passé à temps partiel. J'ai arrêté de travailler. Le deuxième parent s'en chargeait. Un proche s'en chargeait. Je n'avais pas besoin de me libérer. Autre."
-],
-[
-"Q051.mp3",
-"Question 51",
-"Question 51. Pendant ces rendez-vous, comment faisiez-vous pour les frères et sœurs? Plusieurs réponses possibles. Il n'y avait pas de frère ou de sœur. Ils venaient avec nous et attendaient sur place. Ils étaient à l'école, au collège ou au lycée, à la garderie ou à une activité. Je payais quelqu'un pour les garder. Le deuxième parent les gardait. Un proche les gardait. Ils restaient seuls à la maison. Autre."
-],
-[
-"Q052.mp3",
-"Question 52",
-"Les séances pendant la classe. Question 52. Certaines séances avaient-elles lieu pendant la classe? Oui, toutes ou presque. Oui, une partie. Non, jamais. Je ne sais plus."
-],
-[
-"Q053.mp3",
-"Question 53",
-"Question 53. Si oui, combien de fois par semaine? Une fois. 2 fois. 3 fois. 4 fois ou plusse. Non concerné."
-],
-[
-"Q054.mp3",
-"Question 54",
-"Question 54. Pendant combien de temps votre enfant quittait-il la classe, de la sortie au retour, trajet et attente compris? Moins de 45 minutes. Entre 45 minutes et une heure. Entre une heure et une heure 30. Entre une heure 30 et 2 heures. Plus de 2 heures. Je ne sais plus. Non concerné."
-],
-[
-"Q055.mp3",
-"Question 55",
-"Question 55. À quelle heure votre enfant quittait-il l'école, le collège ou le lycée? Plusieurs réponses possibles. 8 heures 30. 9 heures. 9 heures 30. 10 heures. 10 heures 30. 11 heures. 11 heures 30. Sur la pause du midi. 13 heures 30. 14 heures. 14 heures 30. 15 heures. 15 heures 30. 16 heures. Je ne sais plus exactement, c'était le matin. Je ne sais plus exactement, c'était l'après-midi. Non concerné."
-],
-[
-"Q056.mp3",
-"Question 56",
-"Question 56. Comment se passait cette sortie? Plusieurs réponses possibles. Votre enfant arrivait plus tard en classe, le matin. Votre enfant quittait la classe et y revenait dans la journée. Votre enfant quittait la classe plus tôt et n'y revenait que le lendemain. La séance tenait sur la pause du midi, sans manquer la classe. Non concerné."
-],
-[
-"Q057.mp3",
-"Question 57",
-"Question 57. Est-ce que manquer ces heures de classe a posé un problème? Plusieurs réponses possibles. Non, aucun. Oui, du retard dans certaines matières. Oui, l'enseignante ou l'enseignant le faisait remarquer. Oui, il fallait rattraper le soir ou le week-end. Oui, votre enfant n'aimait pas sortir de classe devant les autres. Autre. Je ne sais plus. Non concerné."
-],
-[
-"Q058.mp3",
-"Question 58",
-"Question 58. Quand une séance avait lieu pendant la classe, qui accompagnait votre enfant de l'école, du collège ou du lycée à la séance? Plusieurs réponses possibles. Je l'accompagnais moi-même. Le deuxième parent l'accompagnait. Un proche l'accompagnait. Une personne payée l'accompagnait. Un taxi ou un transport l'emmenait. Mon enfant y allait seul. Non concerné. Autre."
-],
-[
-"Q059.mp3",
-"Question 59",
-"Question 59. Est-ce que l'école, le collège ou le lycée acceptait facilement que votre enfant sorte de classe pour ses séances? Oui, sans difficulté. Oui, mais pas au début. Oui, mais il fallait se justifier à nouveau chaque année. Non, l'école, le collège ou le lycée a refusé. Non concerné."
-],
-[
-"Q060.mp3",
-"Question 60",
-"Question 60. Quels documents vous a-t-on demandés à l'école, au collège ou au lycée pour ces sorties régulières? Plusieurs réponses possibles. Aucun, un accord verbal a suffi. Une autorisation écrite à signer, chaque année. Une décharge de responsabilité à chaque sortie. Un projet d'accueil individualisé, un plan d'accompagnement personnalisé ou un projet personnalisé de scolarisation, qui le prévoyait. Une convention entre l'école, le collège ou le lycée et le professionnel. Un certificat ou une ordonnance du médecin. Autre. Je ne sais plus. Non concerné."
-],
-[
-"Q061.mp3",
-"Question 61",
-"Question 61 partie une. Si le centre s'était occupé de ces allers-retours pendant le temps scolaire, cela vous aurait-il intéressé? Oui, beaucoup. Oui, à certaines conditions. Non. Non concerné."
-],
-[
-"Q061_2.mp3",
-"Question 61.2",
-"Question 61 partie 2. Si oui, à certaines conditions : lesquelles? Plusieurs réponses possibles. Un prix raisonnable. Toujours la même personne, connue de mon enfant. Un message à chaque départ et à chaque arrivée. Un véhicule adapté, avec sièges auto. L'accord de l'école, du collège ou du lycée. Peu de temps de classe manqué. Non concerné. Autre : si vous cochez autre, écrivez laquelle."
-],
-[
-"Q062.mp3",
-"Question 62",
-"Question 62. Auriez-vous accepté que votre enfant soit emmené et ramené par quelqu'un du centre? Oui. Oui, seulement si c'est toujours la même personne, identifiée. Non, j'aurais voulu l'accompagner moi-même. Non concerné."
-],
-[
-"Q063.mp3",
-"Question 63 (tableau)",
-"Partie F. Le temps, hors trajets. Question 63. Par semaine, combien de temps passiez-vous sur chacune de ces tâches? Ligne une. Aide aux devoirs et aux leçons. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures. Ligne 2. Exercices demandés par les professionnels, à refaire à la maison. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures. Ligne 3. Appels, mails, relances: professionnels, école, collège ou lycée, maison départementale des personnes handicapées, mutuelle. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures. Ligne 4. Lecture de comptes rendus, de courriers, de dossiers. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures. Ligne 5. Recherche d'information, de professionnels, de solutions. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures."
-],
-[
-"Q064.mp3",
-"Question 64",
-"Question 64. Combien de réunions pour votre enfant aviez-vous par an, environ, école, collège ou lycée, équipe éducative, maison départementale des personnes handicapées? Aucune. Une ou 2 réunions par an. Entre 3 et 5 réunions par an. Entre 6 et 10 réunions par an. Plus de 10 réunions par an."
-],
-[
-"Q065.mp3",
-"Question 65",
-"Question 65. Et combien de temps durait chacune de ces réunions, déplacement compris? Moins d'une heure. Entre une et 2 heures. Une demi-journée. Une journée entière. Non concerné."
-],
-[
-"Q066.mp3",
-"Question 66",
-"Question 66. En général, qui s'occupait des rendez-vous, des devoirs et des démarches? Surtout moi. Surtout le deuxième parent. Nous deux, à peu près à égalité. Surtout un proche. Moi seul, il n'y avait personne d'autre. Autre."
-],
-[
-"Q067.mp3",
-"Question 67",
-"Incidences sur votre travail. Question 67. Cet accompagnement a-t-il eu des conséquences sur votre travail, ou sur celui du deuxième parent? Plusieurs réponses possibles. Non, cela n'a rien changé au travail. Il a fallu poser des congés ou des erre té té pour les rendez-vous. Il a fallu aménager les horaires, sans perte de salaire. Il a fallu aménager les horaires, avec perte de salaire. Il a fallu réduire le temps de travail. Il a fallu arrêter de travailler. Il a fallu renoncer à une promotion, une mutation ou une reprise d'études. Autre."
-],
-[
-"Q068.mp3",
-"Question 68",
-"Question 68. Qui a surtout été concerné par ces changements au travail? Surtout moi. Surtout le deuxième parent. Nous deux, à peu près à égalité. Non concerné."
-],
-[
-"Q069.mp3",
-"Question 69",
-"Question 69. Si vous avez dû poser des congés ou des erre té té : combien de jours par an? 5 jours par an ou moins. Entre 6 et 10 jours par an. Entre 11 et 20 jours par an. 21 jours par an ou plusse. Non concerné."
-],
-[
-"Q070.mp3",
-"Question 70",
-"Question 70. Si le temps de travail a été réduit, de combien d'heures par semaine? 4 heures ou moins. Entre 5 et 8 heures. Entre 9 et 16 heures. 17 heures ou plusse. Non concerné."
-],
-[
-"Q071.mp3",
-"Question 71",
-"Question 71. Si le temps de travail a été réduit : pendant combien de temps? Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Non concerné."
-],
-[
-"Q072.mp3",
-"Question 72",
-"Question 72. Si une activité a été arrêtée, pendant combien de temps? Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Non concerné."
-],
-[
-"Q073.mp3",
-"Question 73",
-"Question 73. Par an, combien de revenus votre foyer a-t-il perdus à cause de l'accompagnement de votre enfant? 1000 € ou moins. Entre 1001 et 5000 €. Entre 5001 et 15000 €. Entre 15001 et 30000 €. Plus de 30000 €. Je ne saurais pas dire. Non concerné."
-],
-[
-"Q074.mp3",
-"Question 74",
-"Partie G. Les autres dépenses. Passons à la somme que vous avez dépensée vous-même pour votre enfant, en plus des séances et des bilans, sur toute la durée de son accompagnement. Ne comptez pas celle liée aux trajets, on les a déjà étudiés. Question 74. Avez-vous dû équiper votre enfant spécialement pour ses apprentissages? Non, pas d'équipement particulier. Oui, uniquement pour la maison. Oui, uniquement pour l'école, le collège ou le lycée. Oui, pour les 2."
-],
-[
-"Q075.mp3",
-"Question 75",
-"Question 75. Sur toute la durée de son accompagnement, combien avez-vous dépensé en ordinateur, tablette, logiciels ou licences achetés spécialement pour votre enfant? Rien. 300 € ou moins. Entre 301 et 1000 €. Entre 1001 et 3000 €. 3001 € ou plusse. Je ne sais plus."
-],
-[
-"Q076.mp3",
-"Question 76",
-"Question 76. Et en manuels, méthodes, jeux ou matériel adapté? Rien. 300 € ou moins. Entre 301 et 1000 €. Entre 1001 et 3000 €. 3001 € ou plusse. Je ne sais plus."
-],
-[
-"Q077.mp3",
-"Question 77",
-"Question 77. Et en stages, ateliers ou séjours spécifiques à ses troubles? Rien. 300 € ou moins. Entre 301 et 1000 €. Entre 1001 et 3000 €. 3001 € ou plusse. Je ne sais plus."
-],
-[
-"Q078.mp3",
-"Question 78",
-"Question 78. Pour payer tout cela, quelles aides ou quels remboursements avez-vous reçus? Plusieurs réponses possibles. Un remboursement de la mutuelle. Le crédit d'impôt pour des services à domicile. L'allocation d'éducation de l'enfant handicapé. La prestation de compensation du handicap. Une aide du comité social et économique, ex comité d'entreprise, ou de l'employeur. Je n'ai reçu aucune aide. Autre."
-],
-[
-"Q079.mp3",
-"Question 79",
-"Question 79. Avez-vous demandé une aide ou un remboursement sans l'obtenir? Plusieurs réponses possibles. Non, rien ne m'a été refusé. Un remboursement de la mutuelle. L'allocation d'éducation de l'enfant handicapé. La prestation de compensation du handicap. Une aide du comité social et économique, ex comité d'entreprise, ou de l'employeur. Autre."
-],
-[
-"Q080.mp3",
-"Question 80",
-"Partie H. Le coût total. Question 80. À votre avis, combien ce parcours vous coûtait-il par an, tout compris? Une fourchette suffit. 500 € ou moins. Entre 501 et 1000 €. Entre 1001 et 2000 €. Entre 2001 et 4000 €. Plus de 4000 €. Je ne sais pas."
-],
-[
-"Encadre_avant_Q081.mp3",
-"Encadré « Comment remplir »",
-"Partie I. Ce que vous auriez voulu, pour votre enfant. Vous arrivez dans la dernière ligne droite! C'est la partie la plus importante pour moi : elle me dit ce dont votre enfant a bénéficié, et si cela a réellement compté pour lui ou pour elle."
-],
-[
-"Q081.mp3",
-"Question 81 (tableau)",
-"Question 81. Pour chaque ligne : votre enfant en a-t-il bénéficié, et était-ce important? Une seule case par ligne. Ligne une. Des séances régulières, chaque semaine. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 2. Des séances en petit groupe, avec d'autres enfants qui ont les mêmes difficultés. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 3. Tous les bilans faits au même endroit. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 4. Les résultats de tous les bilans expliqués par une seule personne, en une seule fois. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 5. Une explication donnée à votre enfant lui-même, sur son trouble et sa façon d'apprendre. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 6. Du matériel adapté prêté, au lieu de devoir l'acheter. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 7. Quelqu'un qui lui apprend à se servir de ce matériel. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 8. De l'aide aux devoirs par quelqu'un qui connaît son trouble. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 9. Quelqu'un qui lui apprend des méthodes de travail adaptées à sa façon d'apprendre. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 10. Quelqu'un qui fait les trajets entre l'école, le collège ou le lycée et ses séances, à votre place. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 11. Une seule personne qui organise tout le suivi pour vous. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé."
-],
-[
-"Q082.mp3",
-"Question 82",
-"Question 82. Y a-t-il autre chose, qui n'est pas dans la liste au-dessus, qui aurait aidé votre enfant? Cette question est facultative."
-],
-[
-"Q083.mp3",
-"Question 83 (tableau)",
-"Partie J. Ce que vous auriez voulu, pour vous, parents. Question 83. Pour chaque ligne : est-ce que cela vous aurait aidé, vous, en tant que parent? Une seule case par ligne. Ligne une. Une explication simple de la différence de votre enfant, et de ce qu'elle change au quotidien. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 2. Un espace de soutien pour vous : être écouté, rencontrer d'autres parents. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 3. Des conseils pour le soir pour éviter les tensions. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 4. Un retour après chaque séance, plutôt qu'un seul compte rendu par an. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 5. Un retour régulier, par exemple toutes les 3 ou 4 séances, plutôt qu'à chaque séance ou une seule fois à la fin. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 6. Une seule personne référente, qui connaît tout le dossier et fait le lien avec les administrations à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 7. Une personne référente qui monte et suit le dossier auprès de la maison départementale des personnes handicapées à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 8. Les rendez-vous de tous vos enfants concernés au même moment, au même endroit. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 9. Le coût total de l'année annoncé à l'avance. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé."
-],
-[
-"Q084.mp3",
-"Question 84",
-"Question 84. Y a-t-il autre chose, qui n'est pas dans la liste au-dessus, qui vous aurait aidé, vous? Cette question est facultative."
-],
-[
-"Q085.mp3",
-"Question 85 (tableau)",
-"Partie K. Ce que vous auriez voulu, avec l'école, le collège ou le lycée. Question 85. Pour chaque ligne : est-ce que cela vous aurait aidé, dans vos relations avec l'école, le collège ou le lycée? Une seule case par ligne. Ligne une. Des séances pendant le temps scolaire. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 2. Quelqu'un qui vient observer votre enfant en classe, pour mieux comprendre ses difficultés. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 3. Quelqu'un, autre que l'accompagnant d'élève en situation de handicap, qui aide l'enseignant à adapter ses supports et ses consignes au profil de votre enfant. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 4. Une personne référente qui vérifie, à votre place, que les aménagements prévus sont appliqués en classe. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 5. Une personne référente qui vous accompagne aux réunions avec l'école, le collège ou le lycée. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 6. Une personne référente qui vous représente aux réunions, à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 7. Une personne référente qui fait le lien avec l'école, le collège ou le lycée toute l'année, sans que vous ayez à relancer. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé."
-],
-[
-"Q086.mp3",
-"Question 86",
-"Question 86. Y a-t-il autre chose, qui n'est pas dans la liste au-dessus, que vous auriez voulu avec l'école, le collège ou le lycée? Cette question est facultative."
-],
-[
-"Q087.mp3",
-"Question 87",
-"Partie L. Ce qui compte le plus pour vous, et à quel prix? Question 87. Dans cette liste, quels sont les 3 qui auraient compté le plus pour vous? 3 réponses. Avoir des séances régulières, chaque semaine. Passer tous les bilans au même endroit et au même moment. Avoir les résultats des bilans en une seule fois, avec leur explication. Avoir une seule personne référente, qui connaît votre dossier et fait le lien avec l'école, le collège ou le lycée et les administrations. Avoir une personne qui assure les trajets entre l'école, le collège ou le lycée et les séances, à votre place. Avoir des séances sur le temps scolaire. Avoir du matériel prêté au lieu de devoir vous équiper d'un coup. Avoir une personne qui apprend à votre enfant à se servir de son matériel adapté. Avoir de l'aide aux devoirs par quelqu'un qui connaît le trouble de votre enfant. Avoir un espace de soutien pour vous, parents. Connaître par avance le coût annuel du suivi de votre enfant."
-],
-[
-"Q087b_question_du_prix.mp3",
-"Encadré « La question du prix » et son montant",
-"La question du prix. Pour avoir accès à un lieu qui réunit toute cette liste, combien auriez-vous accepté de payer par mois, pour un enfant? Sans compter les séances avec les professionnels, payées à part. Écrivez le montant en euros."
-],
-[
-"Q088.mp3",
-"Question 88",
-"Question 88. Auriez-vous pu payer cette somme? Oui, sans difficulté. Oui, mais j'aurais dû faire des économies ailleurs. Oui, mais seulement avec une aide financière. Non, c'était trop pour notre budget."
-],
-[
-"Q089.mp3",
-"Question 89",
-"Question 89. À quel rythme auriez-vous préféré payer cette somme? Chaque mois. Tous les 2 mois. Tous les 3 mois. Tous les 6 mois. Une fois par an, en une seule fois."
-],
-[
-"Service_1_avant_Q090.mp3",
-"Présentation du service 1",
-"Partie M. 3 choses qui n'existent pas encore. Voici maintenant 3 services, que personne ne propose aujourd'hui, et que j'aimerais mettre en place. Votre avis m'est essentiel. Pour chacun de ces services, dites-nous combien vous auriez été prêt à payer par mois. Premier service : on s'occupe des trajets! Si votre enfant avait été pris en charge sur le temps scolaire, une personne référente l'aurait accompagné, avec 2 ou 3 camarades de son établissement ou d'un autre, eux aussi suivis au centre, dans la navette du centre. Soit tôt le matin : vous auriez déposé votre enfant au centre, la personne référente aurait pris le relais. Après la séance, la navette aurait assuré le retour à l'école, au collège ou au lycée. Soit en cours de journée : la navette et la personne référente seraient venues chercher votre enfant à l'école, au collège ou au lycée, l'auraient amené au centre, et auraient assuré le retour en classe après la séance. Soit en fin de journée : la navette et la personne référente seraient venues chercher votre enfant à l'école, au collège ou au lycée et l'auraient amené au centre. Et vous seriez passé au centre après la séance."
-],
-[
-"Q090.mp3",
-"Question 90",
-"Question 90. Est-ce que ce service de navette vous aurait intéressé? Oui. Peut-être. Non."
-],
-[
-"Q091.mp3",
-"Question 91",
-"Question 91. À quel tarif mensuel maximum l'auriez-vous pris? Mettez 0 si ça ne vous aurait pas intéressé. Écrivez le montant en euros."
-],
-[
-"Q092.mp3",
-"Question 92",
-"Question 92. Si vous avez répondu non ou peut-être à la question 90 : pour quelles raisons? Plusieurs réponses possibles. Ça aurait été trop cher. J'aurais préféré accompagner mon enfant moi-même. Je n'aurais pas eu confiance. Mon enfant n'aurait pas voulu. Je n'en avais pas besoin. Non concerné, j'ai répondu oui. Autre."
-],
-[
-"Service_2_avant_Q093.mp3",
-"Présentation du service 2",
-"Deuxième service : l'information après la séance. Le soir de chaque séance, vous auriez reçu un message de l'équipe vous indiquant ce que votre enfant a travaillé, et vous proposant 2 ou 3 activités simples à faire ensemble à la maison, les jours suivants, pour fixer ce qui a été appris. En tout, cela vous aurait pris environ 10 minutes."
-],
-[
-"Q093.mp3",
-"Question 93",
-"Question 93. Est-ce que ce service d'information après la séance vous aurait intéressé? Oui. Peut-être. Non."
-],
-[
-"Q094.mp3",
-"Question 94",
-"Question 94. À quel tarif mensuel maximum l'auriez-vous pris? Mettez 0 si ça ne vous aurait pas intéressé. Écrivez le montant en euros."
-],
-[
-"Q095.mp3",
-"Question 95",
-"Question 95. Ces activités, les auriez-vous faites avec votre enfant? Tous les soirs. Quelques fois par semaine. Le week-end. Franchement, non."
-],
-[
-"Q096.mp3",
-"Question 96",
-"Question 96. Comment auriez-vous voulu recevoir ce message? Plusieurs réponses possibles. Par esse èm esse, sur le téléphone d'un parent. Par esse èm esse, sur les téléphones des 2 parents. Par imèle, à un parent. Par imèle, aux 2 parents. Dans une application. Sur papier, dans le cahier. Peu importe."
-],
-[
-"Q097.mp3",
-"Question 97",
-"Question 97. Votre enfant a-t-il ou elle accès à un ordinateur ou une tablette à la maison pour travailler? Oui. Oui, mais partagé. Non."
-],
-[
-"Service_3_avant_Q098.mp3",
-"Présentation du service 3",
-"Troisième service : quelqu'un s'occupe de tout le dossier à votre place. Une personne référente, qui connaît votre enfant et son dossier, se serait occupée de toute la coordination entre les professionnels, les administrations et vous. Elle vous aurait représenté aux réunions et aurait monté vos dossiers administratifs à votre place. Vous n'auriez eu qu'un seul contact pour tout le suivi de votre enfant."
-],
-[
-"Q098.mp3",
-"Question 98",
-"Question 98. Est-ce que ce service de coordination complète vous aurait intéressé? Oui. Peut-être. Non."
-],
-[
-"Q099.mp3",
-"Question 99",
-"Question 99. À quel tarif mensuel maximum l'auriez-vous pris? Mettez 0 si ça ne vous aurait pas intéressé. Écrivez le montant en euros."
-],
-[
-"Q100.mp3",
-"Question 100",
-"Partie N. Et pour finir, vos mots sur vos maux. Question 100. Finalement, qu'est-ce qui aura été le plus difficile pour vous durant tout ce parcours pour votre enfant? Écrivez votre réponse."
-],
-[
-"Q101.mp3",
-"Question 101",
-"Question 101. Qu'est-ce qui a le mieux marché? Écrivez votre réponse."
-],
-[
-"Fin_1.mp3",
-"Autorisation 1",
-"Ultimes questions d'autorisation. Acceptez-vous de relayer le deuxième questionnaire auprès des familles de votre réseau, qui vivent cela aujourd'hui? Oui, à quelques familles. Oui, largement, j'en connais beaucoup. Non."
-],
-[
-"Fin_2.mp3",
-"Autorisation 2",
-"M'autorisez-vous à vous citer pour la dernière partie, vos mots sur vos maux? Oui, de manière anonyme. Oui, avec mon prénom. Non, cela reste entre nous deux."
-],
-[
-"Fin_3.mp3",
-"Autorisation 3",
-"Souhaitez-vous être tenu informé de l'ouverture du centre? Oui. Non. Si oui, indiquez votre prénom et votre adresse imèle."
-],
-[
-"Fin_4.mp3",
-"Autorisation 4",
-"Souhaitez-vous y prendre activement part, comités d'usagers, association, groupes de parents? Oui. Peut-être. Non."
-],
-[
-"Fin_remerciements.mp3",
-"Mot de fin",
-"Encore merci pour vos réponses et pour le temps que vous m'avez consacré. Je vous souhaite de douces fêtes de fin d'année, sans oublier le coucou à votre grand de ma part. Madame Tiéfine."
-]
+ [
+  "00_consentement.mp3",
+  "Case de consentement",
+  "En cochant cette case, vous acceptez que vos réponses soient utilisées uniquement par Madame Tiéfine pour préparer son projet de Centre T, S, L, A, 78. Cochez la case pour commencer."
+ ],
+ [
+  "Q001.mp3",
+  "Question 1",
+  "Partie A. Votre foyer. Question 1. Combien d'enfants avez-vous? 1. 2. 3. 4. 5 ou plusse."
+ ],
+ [
+  "Q002.mp3",
+  "Question 2",
+  "Question 2. Combien d'entre eux ont eu des difficultés d'apprentissage, diagnostiquées ou non? 1. 2. 3. 4 ou plusse."
+ ],
+ [
+  "Q003.mp3",
+  "Question 3",
+  "Question 3. Combien vivent encore chez vous? Aucun. 1. 2. 3. 4 ou plusse."
+ ],
+ [
+  "Q004.mp3",
+  "Question 4",
+  "Question 4. Si plusieurs de vos enfants ont été accompagnés, leurs rendez-vous étaient-ils regroupés, même jour, même lieu? Oui, le plus souvent. Parfois. Non, jamais. Je n'ai qu'un seul enfant concerné."
+ ],
+ [
+  "Q005.mp3",
+  "Question 5",
+  "Question 5. Pour vos autres enfants concernés, avez-vous repéré les signes plus tôt? Oui. Non. Je n'ai pas d'enfant plus jeune concerné."
+ ],
+ [
+  "Q006.mp3",
+  "Question 6",
+  "Question 6. Vous qui remplissez ce questionnaire, vous êtes: La mère. Le père. Une autre personne qui élève l'enfant."
+ ],
+ [
+  "Q007.mp3",
+  "Question 7",
+  "Question 7. Et vous-même, êtes-vous concerné par un trouble du langage et ou des apprentissages? Oui, diagnostiqué. Oui, jamais diagnostiqué mais reconnu. Non. Je ne sais pas."
+ ],
+ [
+  "Q008.mp3",
+  "Question 8",
+  "Question 8. L'autre parent de votre enfant est: La mère. Le père. Une autre personne qui élève l'enfant avec vous. Il n'y a pas d'autre parent."
+ ],
+ [
+  "Q009.mp3",
+  "Question 9",
+  "Question 9. Et cette personne, est-elle concernée par un trouble du langage et ou des apprentissages? Oui, diagnostiqué. Oui, jamais diagnostiqué mais reconnu. Non. Je ne sais pas. Il n'y a pas d'autre parent."
+ ],
+ [
+  "Q010.mp3",
+  "Question 10",
+  "Question 10. Si un deuxième enfant a été accompagné : dans quelles disciplines? Plusieurs réponses possibles. Orthophonie. Psychomotricité. Ergothérapie. Psychologue. Orthoptie. Graphothérapie. Soutien scolaire. Non concerné, pas d'autre enfant accompagné. Autre."
+ ],
+ [
+  "Q011.mp3",
+  "Question 11",
+  "Question 11. Finalement, pour votre deuxième enfant accompagné, son accompagnement a été : Plus léger que celui du premier ou de la première. À peu près équivalent. Plus lourd. Non concerné, pas d'autre enfant accompagné."
+ ],
+ [
+  "Q012.mp3",
+  "Question 12",
+  "Question 12. Qu'est-ce que cela impliquait pour vos trajets? Le même déplacement servait aux deux. Il fallait doubler les déplacements. Les deux, selon les périodes. Non concerné, pas d'autre enfant accompagné."
+ ],
+ [
+  "Q013.mp3",
+  "Question 13",
+  "Question 13. Pour ce deuxième enfant, quelle était la discipline la plus suivie? Orthophonie. Psychomotricité. Ergothérapie. Orthoptie. Psychologue. Graphothérapie. Soutien scolaire. Non concerné, pas d'autre enfant accompagné. Autre."
+ ],
+ [
+  "Q014.mp3",
+  "Question 14",
+  "Question 14. Pour ce deuxième enfant, quel était votre reste à charge par séance dans cette discipline, après remboursements de la Sécurité sociale et de votre mutuelle? 0 euro. Moins de 30 €. Entre 30 et 60 €. Plus de 60 €. Je ne sais plus. Non concerné, pas d'autre enfant accompagné."
+ ],
+ [
+  "Encadre_avant_Q015.mp3",
+  "Encadré « Pour la suite »",
+  "Pour la suite. La suite du questionnaire porte sur un seul de vos enfants: celui qui a vu le plus de professionnels. Si 2 sont à égalité, prenez l'aîné. Plus loin, nous reviendrons sur les autres enfants."
+ ],
+ [
+  "Q015.mp3",
+  "Question 15",
+  "Partie B. Cet enfant, et son calendrier. Question 15. Quel âge a aujourd'hui votre enfant, celui qui a vu le plus de professionnels? 15 ans ou moins. 16 ou 17 ans. 18 ou 19 ans. 20 ans ou plusse."
+ ],
+ [
+  "Q016.mp3",
+  "Question 16",
+  "Question 16. Quel était son âge lors de vos premières inquiétudes? Avant 3 ans. Entre 3 et 5 ans, maternelle. 6 ou 7 ans, cé pé, cé euh 1. 8 ou 9 ans, cé euh 2, cé èm 1. 10 ou 11 ans, cé èm 2, sixième. 12 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q017.mp3",
+  "Question 17",
+  "Question 17. Quel était son âge au diagnostic? Avant 3 ans. Entre 3 et 5 ans, maternelle. 6 ou 7 ans, cé pé, cé euh 1. 8 ou 9 ans, cé euh 2, cé èm 1. 10 ou 11 ans, cé èm 2, sixième. 12 ans ou plusse. Je ne sais plus. Jamais diagnostiqué."
+ ],
+ [
+  "Q018.mp3",
+  "Question 18",
+  "Question 18. Quel était son âge au début de la première prise en charge? Avant 3 ans. Entre 3 et 5 ans, maternelle. 6 ou 7 ans, cé pé, cé euh 1. 8 ou 9 ans, cé euh 2, cé èm 1. 10 ou 11 ans, cé èm 2, sixième. 12 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q019.mp3",
+  "Question 19",
+  "Question 19. Au total, combien d'années a duré son accompagnement? Moins de 2 ans. 2 ou 3 ans. 4 ou 5 ans. Entre 6 et 8 ans. Plus de 8 ans."
+ ],
+ [
+  "Q020.mp3",
+  "Question 20",
+  "Question 20. Aujourd'hui, que fait votre enfant? Au lycée. En études. En apprentissage. En emploi. Sans activité pour le moment. Autre."
+ ],
+ [
+  "Q021.mp3",
+  "Question 21",
+  "Question 21. Aujourd'hui, où en est son accompagnement? Il se poursuit encore. Il s'est arrêté avant la fin de ce qui était prévu. Il est terminé depuis moins d'un an. Il est terminé depuis 1 ou 2 ans. Il est terminé depuis 3 ans ou plusse."
+ ],
+ [
+  "Q022.mp3",
+  "Question 22",
+  "Question 22. Quels troubles avaient été identifiés? Plusieurs réponses possibles. Dyslexie. Dysorthographie. Dyscalculie. Dyspraxie, trouble développemental de la coordination. Dysphasie. Trouble du déficit de l'attention, avec ou sans hyperactivité. Haut potentiel. Difficultés réelles mais jamais diagnostiquées. Autre."
+ ],
+ [
+  "Q023.mp3",
+  "Question 23",
+  "Question 23. Qui a alerté en premier? Vous. Son enseignante ou son enseignant. Le médecin. Un autre professionnel de santé. Votre enfant. Autre."
+ ],
+ [
+  "Q024.mp3",
+  "Question 24",
+  "Question 24. Comment avez-vous trouvé les professionnels qui ont suivi votre enfant? Plusieurs réponses possibles. Par l'école, le collège ou le lycée, une enseignante ou un enseignant. Par le médecin traitant ou le pédiatre. Par le médecin scolaire ou la protection maternelle et infantile. Par une autre famille, le bouche-à-oreille. Par une association de familles. Par internet, un annuaire, les réseaux sociaux. Par une plateforme de coordination et d'orientation, ou un centre de référence des troubles du langage et des apprentissages. Par l'hôpital. Autre."
+ ],
+ [
+  "Q025.mp3",
+  "Question 25",
+  "Question 25. Parmi ces professionnels, comment aviez-vous trouvé celui ou celle en qui vous aviez le plus confiance? Par l'école, le collège ou le lycée. Par un médecin. Par une autre famille. Par une association. Par internet. Par une plateforme de coordination et d'orientation, un centre de référence des troubles du langage et des apprentissages, ou l'hôpital. Autre."
+ ],
+ [
+  "Q026.mp3",
+  "Question 26",
+  "Question 26. Quels sont les aménagements scolaires obtenus? Plusieurs réponses possibles. Aucun. Un programme personnalisé de réussite éducative. Un plan d'accompagnement personnalisé. Un projet personnalisé de scolarisation, avec la maison départementale des personnes handicapées. Autre."
+ ],
+ [
+  "Q027.mp3",
+  "Question 27",
+  "Question 27. Quel était son âge lorsque vous les avez obtenus? Avant 3 ans. Entre 3 et 5 ans, maternelle. 6 ou 7 ans, cé pé, cé euh 1. 8 ou 9 ans, cé euh 2, cé èm 1. 10 ou 11 ans, cé èm 2, sixième. 12 ans ou plusse. Je ne sais plus. Nous n'en avons obtenu aucun."
+ ],
+ [
+  "Q028.mp3",
+  "Question 28",
+  "Question 28. Et ont-ils été réellement appliqués? Oui. En partie. Non. Nous n'en avons obtenu aucun."
+ ],
+ [
+  "Q029.mp3",
+  "Question 29",
+  "Partie B bis. Avant la première prise en charge. Question 29. Au début de la première prise en charge, un bilan avait-il déjà été fait? Non, le bilan a été fait au début de la prise en charge. Oui, fait quelques mois avant. Oui, fait plus d'un an avant. Je ne sais plus."
+ ],
+ [
+  "Q030.mp3",
+  "Question 30",
+  "Question 30. Avez-vous changé de professionnel dans une même discipline en cours de parcours? Non. Oui, une fois. Oui, plusieurs fois."
+ ],
+ [
+  "Q031.mp3",
+  "Question 31",
+  "Question 31. Si oui, un nouveau bilan a-t-il été fait? Oui, un bilan complet. Oui, un bilan plus court. Non, le bilan existant a été repris. Je ne sais plus. Nous n'avons pas changé de professionnel."
+ ],
+ [
+  "Q032.mp3",
+  "Question 32",
+  "Question 32. Si un centre comme celui-ci avait existé, à quel moment auriez-vous voulu y entrer? Dès les premières inquiétudes, avant tout bilan. Après le diagnostic, avant tout suivi. En cours de suivi. Nous n'y serions pas allés."
+ ],
+ [
+  "Q033.mp3",
+  "Question 33",
+  "Question 33. Et vous y seriez venus pour: Tout le parcours au même endroit. Un soin précis, en gardant les autres professionnels. Un bilan seulement. Je ne sais pas. Nous n'y serions pas allés."
+ ],
+ [
+  "Q034.mp3",
+  "Question 34",
+  "Question 34. Y a-t-il un professionnel que vous auriez tenu à garder de votre côté? Non. Orthophonie. Psychomotricité. Ergothérapie. Orthoptie. Psychologue. Graphothérapie. Soutien scolaire. Autre."
+ ],
+ [
+  "Q035.mp3",
+  "Question 35 (tableau)",
+  "Passons aux choses sérieuses, c'est la partie la plus dense, tenez bon! Partie C. Les séances: ce que vous avez payé, et ce que cela valait vraiment pour vous. Question 35. Pour chaque discipline que votre enfant a suivie, remplissez sa ligne. Pour chaque ligne, il y a 3 questions."
+ ],
+ [
+  "Q035_1_a.mp3",
+  "Question 35.1 années",
+  "Passons aux choses sérieuses, c'est la partie la plus dense, tenez bon! Partie C. Les séances: ce que vous avez payé, et ce que cela valait vraiment pour vous. Question 35. Pour chaque discipline que votre enfant a suivie, répondez aux 3 questions. Question 35 partie une. Orthophonie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_1_b.mp3",
+  "Question 35.1 séances",
+  "Question 35 partie une. Orthophonie : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_1_c.mp3",
+  "Question 35.1 reste à charge",
+  "Question 35 partie une. Orthophonie : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_2_a.mp3",
+  "Question 35.2 années",
+  "Question 35 partie 2. Psychomotricité : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_2_b.mp3",
+  "Question 35.2 séances",
+  "Question 35 partie 2. Psychomotricité : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_2_c.mp3",
+  "Question 35.2 reste à charge",
+  "Question 35 partie 2. Psychomotricité : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_3_a.mp3",
+  "Question 35.3 années",
+  "Question 35 partie 3. Ergothérapie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_3_b.mp3",
+  "Question 35.3 séances",
+  "Question 35 partie 3. Ergothérapie : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_3_c.mp3",
+  "Question 35.3 reste à charge",
+  "Question 35 partie 3. Ergothérapie : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_4_a.mp3",
+  "Question 35.4 années",
+  "Question 35 partie 4. Orthoptie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_4_b.mp3",
+  "Question 35.4 séances",
+  "Question 35 partie 4. Orthoptie : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_4_c.mp3",
+  "Question 35.4 reste à charge",
+  "Question 35 partie 4. Orthoptie : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_5_a.mp3",
+  "Question 35.5 années",
+  "Question 35 partie 5. Psychologue : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_5_b.mp3",
+  "Question 35.5 séances",
+  "Question 35 partie 5. Psychologue : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_5_c.mp3",
+  "Question 35.5 reste à charge",
+  "Question 35 partie 5. Psychologue : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_6_a.mp3",
+  "Question 35.6 années",
+  "Question 35 partie 6. Graphothérapie : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_6_b.mp3",
+  "Question 35.6 séances",
+  "Question 35 partie 6. Graphothérapie : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_6_c.mp3",
+  "Question 35.6 reste à charge",
+  "Question 35 partie 6. Graphothérapie : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_7_a.mp3",
+  "Question 35.7 années",
+  "Question 35 partie 7. Soutien scolaire, aide aux devoirs : pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_7_b.mp3",
+  "Question 35.7 séances",
+  "Question 35 partie 7. Soutien scolaire, aide aux devoirs : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_7_c.mp3",
+  "Question 35.7 reste à charge",
+  "Question 35 partie 7. Soutien scolaire, aide aux devoirs : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_8_0.mp3",
+  "Question 35.8 laquelle",
+  "Question 35 partie 8. Votre enfant a-t-il suivi une autre discipline, non citée au-dessus? Si oui, laquelle? Écrivez son nom. Cette réponse est facultative."
+ ],
+ [
+  "Q035_8_a.mp3",
+  "Question 35.8 années",
+  "Question 35 partie 8. Pour cette autre discipline : pendant combien d'années? Pas d'autre discipline. Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_8_b.mp3",
+  "Question 35.8 séances",
+  "Question 35 partie 8. Pour cette autre discipline : combien de séances par mois? Une séance ou moins. 2 ou 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Pas d'autre discipline."
+ ],
+ [
+  "Q035_8_c.mp3",
+  "Question 35.8 reste à charge",
+  "Question 35 partie 8. Pour cette autre discipline : quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. Entre 30 et 45 €. Entre 46 et 60 €. Entre 61 et 80 €. Plus de 80 €. Je ne sais plus. Pas d'autre discipline."
+ ],
+ [
+  "Q035_1_1_annees.mp3",
+  "Question 35.1 années",
+  "Question 35 point 1. Orthophonie: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_1_2_seances.mp3",
+  "Question 35.1 séances",
+  "Question 35 point 1. Orthophonie: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_1_3_reste.mp3",
+  "Question 35.1 reste à charge",
+  "Question 35 point 1. Orthophonie: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_2_1_annees.mp3",
+  "Question 35.2 années",
+  "Question 35 point 2. Psychomotricité: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_2_2_seances.mp3",
+  "Question 35.2 séances",
+  "Question 35 point 2. Psychomotricité: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_2_3_reste.mp3",
+  "Question 35.2 reste à charge",
+  "Question 35 point 2. Psychomotricité: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_3_1_annees.mp3",
+  "Question 35.3 années",
+  "Question 35 point 3. Ergothérapie: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_3_2_seances.mp3",
+  "Question 35.3 séances",
+  "Question 35 point 3. Ergothérapie: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_3_3_reste.mp3",
+  "Question 35.3 reste à charge",
+  "Question 35 point 3. Ergothérapie: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_4_1_annees.mp3",
+  "Question 35.4 années",
+  "Question 35 point 4. Orthoptie: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_4_2_seances.mp3",
+  "Question 35.4 séances",
+  "Question 35 point 4. Orthoptie: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_4_3_reste.mp3",
+  "Question 35.4 reste à charge",
+  "Question 35 point 4. Orthoptie: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_5_1_annees.mp3",
+  "Question 35.5 années",
+  "Question 35 point 5. Psychologue: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_5_2_seances.mp3",
+  "Question 35.5 séances",
+  "Question 35 point 5. Psychologue: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_5_3_reste.mp3",
+  "Question 35.5 reste à charge",
+  "Question 35 point 5. Psychologue: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_6_1_annees.mp3",
+  "Question 35.6 années",
+  "Question 35 point 6. Graphothérapie: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_6_2_seances.mp3",
+  "Question 35.6 séances",
+  "Question 35 point 6. Graphothérapie: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_6_3_reste.mp3",
+  "Question 35.6 reste à charge",
+  "Question 35 point 6. Graphothérapie: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_7_1_annees.mp3",
+  "Question 35.7 années",
+  "Question 35 point 7. Soutien scolaire, aide aux devoirs: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_7_2_seances.mp3",
+  "Question 35.7 séances",
+  "Question 35 point 7. Soutien scolaire, aide aux devoirs: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_7_3_reste.mp3",
+  "Question 35.7 reste à charge",
+  "Question 35 point 7. Soutien scolaire, aide aux devoirs: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_8_0_laquelle.mp3",
+  "Question 35.8 laquelle",
+  "Question 35 point 8. Autre discipline: laquelle? Écrivez son nom."
+ ],
+ [
+  "Q035_8_1_annees.mp3",
+  "Question 35.8 années",
+  "Question 35 point 8. Autre: pendant combien d'années? Mon enfant n'en a jamais eu. Moins d'un an. Un an. 2 à 3 ans. 4 à 5 ans. 6 ans et plusse. Je ne sais plus."
+ ],
+ [
+  "Q035_8_2_seances.mp3",
+  "Question 35.8 séances",
+  "Question 35 point 8. Autre: combien de séances par mois? Une séance ou moins. 2 à 3 séances. 4 séances. Plus de 4 séances. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q035_8_3_reste.mp3",
+  "Question 35.8 reste à charge",
+  "Question 35 point 8. Autre: quel était votre reste à charge, par séance? 0 euro. Moins de 30 €. 30 à 45 €. 46 à 60 €. 61 à 80 €. Plus de 80 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q036.mp3",
+  "Question 36",
+  "Question 36. Parmi ces suivis, lesquels vous ont coûté plus cher que ce qu'ils ont réellement apporté à votre enfant? Plusieurs réponses possibles. Aucun, ils valaient tous leur coût. L'orthophonie. La psychomotricité. L'ergothérapie. L'orthoptie. Le psychologue. La graphothérapie. Le soutien scolaire. Un autre."
+ ],
+ [
+  "Q037.mp3",
+  "Question 37",
+  "Question 37. Pensez au suivi qui vous a le plus déçu: pour quelles raisons? Plusieurs réponses possibles. Trop cher pour ce que c'était. Pas assez de résultats. Trop loin. Horaires impossibles. Professionnel pas à l'écoute. Pas coordonné avec le reste de la prise en charge. Pas d'explications, pas de compte rendu. Aucun suivi ne m'a déçu. Autre."
+ ],
+ [
+  "Q038.mp3",
+  "Question 38",
+  "Question 38. Et quand vous avez cherché ces professionnels: combien de temps avez-vous attendu avant le premier rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Entre 7 mois et un an. Plus d'un an. Je ne sais plus."
+ ],
+ [
+  "Q039_1.mp3",
+  "Question 39.1",
+  "Question 39 partie une. Avez-vous dû renoncer à un accompagnement dont votre enfant avait besoin? Oui. Non. Je ne sais plus."
+ ],
+ [
+  "Q039.mp3",
+  "Question 39",
+  "Question 39 partie 2. Si oui, auxquels? Plusieurs réponses possibles. L'orthophonie. La psychomotricité. L'ergothérapie. L'orthoptie. Le psychologue. La graphothérapie. Le soutien scolaire. Non concerné. Un autre : si vous cochez un autre, écrivez lequel."
+ ],
+ [
+  "Q040.mp3",
+  "Question 40",
+  "Question 40. Si vous avez dû renoncer à un ou plusieurs accompagnements : pour quelles raisons? Plusieurs réponses possibles. Trop cher. Délai d'attente trop long. Trop loin, ou horaires impossibles. Mon enfant ne voulait plus y aller. Non concerné. Autre."
+ ],
+ [
+  "Q041.mp3",
+  "Question 41 (tableau)",
+  "Partie D. Les bilans. On parle toujours de l'enfant qui a vu le plus de professionnels différents. Question 41. Pour chaque bilan que votre enfant a passé, remplissez sa ligne. Pour chaque ligne, il y a 3 questions."
+ ],
+ [
+  "Q041_1_a.mp3",
+  "41.1 fois",
+  "Partie D. Les bilans. On parle toujours de l'enfant qui a vu le plus de professionnels. Question 41. Pour chaque bilan que votre enfant a passé, répondez aux 3 questions. Question 41 partie une. Bilan orthophonique : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan orthophonique. Une fois. 2 fois. 3 fois ou plusse."
+ ],
+ [
+  "Q041_1_b.mp3",
+  "41.1 reste",
+  "Question 41 partie une. Bilan orthophonique : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_1_c.mp3",
+  "41.1 délai",
+  "Question 41 partie une. Bilan orthophonique : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_2_a.mp3",
+  "41.2 fois",
+  "Question 41 partie 2. Bilan psychologique, quotient intellectuel, test de Wechsler : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan psychologique. Une fois. 2 fois. 3 fois ou plusse."
+ ],
+ [
+  "Q041_2_b.mp3",
+  "41.2 reste",
+  "Question 41 partie 2. Bilan psychologique, quotient intellectuel, test de Wechsler : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_2_c.mp3",
+  "41.2 délai",
+  "Question 41 partie 2. Bilan psychologique, quotient intellectuel, test de Wechsler : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_3_a.mp3",
+  "41.3 fois",
+  "Question 41 partie 3. Bilan psychomoteur ou ergothérapique : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan psychomoteur ou ergothérapique. Une fois. 2 fois. 3 fois ou plusse."
+ ],
+ [
+  "Q041_3_b.mp3",
+  "41.3 reste",
+  "Question 41 partie 3. Bilan psychomoteur ou ergothérapique : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_3_c.mp3",
+  "41.3 délai",
+  "Question 41 partie 3. Bilan psychomoteur ou ergothérapique : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_4_a.mp3",
+  "41.4 fois",
+  "Question 41 partie 4. Bilan orthoptique ou neurovisuel : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan orthoptique ou neurovisuel. Une fois. 2 fois. 3 fois ou plusse."
+ ],
+ [
+  "Q041_4_b.mp3",
+  "41.4 reste",
+  "Question 41 partie 4. Bilan orthoptique ou neurovisuel : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_4_c.mp3",
+  "41.4 délai",
+  "Question 41 partie 4. Bilan orthoptique ou neurovisuel : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_5_a.mp3",
+  "41.5 fois",
+  "Question 41 partie 5. Bilan neuropsychologique : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan neuropsychologique. Une fois. 2 fois. 3 fois ou plusse."
+ ],
+ [
+  "Q041_5_b.mp3",
+  "41.5 reste",
+  "Question 41 partie 5. Bilan neuropsychologique : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_5_c.mp3",
+  "41.5 délai",
+  "Question 41 partie 5. Bilan neuropsychologique : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_6_a.mp3",
+  "41.6 fois",
+  "Question 41 partie 6. Bilan en centre de référence, centre de référence des troubles du langage et des apprentissages, ou hôpital : combien de fois votre enfant l'a-t-il passé? Mon enfant n'a jamais passé de bilan en centre de référence des troubles du langage et des apprentissages, ou à l'hôpital. Une fois. 2 fois. 3 fois ou plusse."
+ ],
+ [
+  "Q041_6_b.mp3",
+  "41.6 reste",
+  "Question 41 partie 6. Bilan en centre de référence, centre de référence des troubles du langage et des apprentissages, ou hôpital : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_6_c.mp3",
+  "41.6 délai",
+  "Question 41 partie 6. Bilan en centre de référence, centre de référence des troubles du langage et des apprentissages, ou hôpital : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q041_7_0.mp3",
+  "41.7 lequel",
+  "Question 41 partie 7. Votre enfant a-t-il passé un autre bilan, non cité au-dessus? Si oui, lequel? Écrivez son nom. Cette réponse est facultative."
+ ],
+ [
+  "Q041_7_a.mp3",
+  "41.7 fois",
+  "Question 41 partie 7. Pour cet autre bilan : combien de fois votre enfant l'a-t-il passé? Pas d'autre bilan. Une fois. 2 fois. 3 fois ou plusse."
+ ],
+ [
+  "Q041_7_b.mp3",
+  "41.7 reste",
+  "Question 41 partie 7. Pour cet autre bilan : quel était votre reste à charge, par bilan? 0 euro. Moins de 100 €. Entre 100 et 200 €. Entre 201 et 300 €. Entre 301 et 450 €. Plus de 450 €. Je ne sais plus. Pas d'autre bilan."
+ ],
+ [
+  "Q041_7_c.mp3",
+  "41.7 délai",
+  "Question 41 partie 7. Pour cet autre bilan : combien de temps avez-vous attendu le rendez-vous? Moins d'un mois. Entre 1 et 3 mois. Entre 4 et 6 mois. Plus de 6 mois. Je ne sais plus. Pas d'autre bilan."
+ ],
+ [
+  "Q042.mp3",
+  "Question 42",
+  "Question 42. Parmi tous ces bilans, lesquels vous ont coûté plus cher que ce qu'ils ont réellement apporté à votre enfant? Plusieurs réponses possibles. Aucun, ils valaient tous leur coût. L'orthophonique. Le psychologique, quotient intellectuel, test de Wechsler. Le psychomoteur ou ergothérapique. L'orthoptique ou neurovisuel. Le neuropsychologique. Celui en centre de référence des troubles du langage et des apprentissages, ou à l'hôpital. Un autre."
+ ],
+ [
+  "Q043.mp3",
+  "Question 43",
+  "Question 43. Pensez au bilan qui vous a le plus déçu: pour quelles raisons? Plusieurs réponses possibles. Trop cher pour ce que c'était. Pas assez de résultats. Trop loin. Horaires impossibles. Professionnel pas à l'écoute. Pas coordonné avec le reste de la prise en charge. Pas d'explications, pas de compte rendu. Aucun bilan ne m'a déçu. Non concerné, mon enfant n'a passé aucun bilan. Autre."
+ ],
+ [
+  "Q044.mp3",
+  "Question 44",
+  "Question 44. Avez-vous reçu un document qui réunissait tous ces bilans et expliquait la situation de votre enfant dans son ensemble? Oui. Non, j'ai eu un compte rendu par professionnel, jamais de vue d'ensemble. Non, je n'ai presque rien eu par écrit. Non concerné, mon enfant a passé un seul bilan. Non concerné, mon enfant n'a passé aucun bilan. Je ne sais plus."
+ ],
+ [
+  "Q045.mp3",
+  "Question 45",
+  "Partie E. Les trajets. On s'intéresse maintenant à vos allers-retours vers la personne que votre enfant voyait le plus souvent. Question 45. Combien de kilomètres parcouriez-vous pour un aller-retour vers cette personne? Moins de 5 km. Entre 5 et 10 km. Entre 11 et 20 km. Entre 21 et 40 km. Plus de 40 km."
+ ],
+ [
+  "Q046.mp3",
+  "Question 46",
+  "Question 46. Combien de temps prenait un aller-retour vers cette personne, de la préparation au retour à la maison, attente comprise? Moins de 30 minutes. Entre 30 minutes et une heure. Entre une heure et une heure 30. Entre une heure 30 et 2 heures. Plus de 2 heures."
+ ],
+ [
+  "Q047.mp3",
+  "Question 47",
+  "Question 47. Combien d'allers-retours par semaine faisiez-vous vers cette personne? 1 aller-retour. 2 allers-retours. 3 allers-retours. 4 allers-retours ou plusse."
+ ],
+ [
+  "Q048.mp3",
+  "Question 48",
+  "Question 48. Et combien d'allers-retours par semaine faisiez-vous vers toutes les autres personnes qui suivaient votre enfant, en tout? Aucun. 1 aller-retour. 2 allers-retours. 3 allers-retours. 4 allers-retours ou plusse."
+ ],
+ [
+  "Q049.mp3",
+  "Question 49",
+  "Question 49. Quel temps de trajet maximum acceptiez-vous pour vous rendre chez un professionnel? Durée de l'aller seulement. Moins de 10 minutes. Entre 10 et 20 minutes. Entre 21 et 30 minutes. Entre 31 et 45 minutes. Plus de 45 minutes."
+ ],
+ [
+  "Q050.mp3",
+  "Question 50",
+  "Question 50. Comment faisiez-vous pour vous libérer et accompagner votre enfant à ses rendez-vous? Plusieurs réponses possibles. J'avais des horaires de travail aménagés. Je posais des jours de congé. Je suis passé à temps partiel. J'ai arrêté de travailler. Le deuxième parent s'en chargeait. Un proche s'en chargeait. Je n'avais pas besoin de me libérer. Autre."
+ ],
+ [
+  "Q051.mp3",
+  "Question 51",
+  "Question 51. Pendant ces rendez-vous, comment faisiez-vous pour les frères et sœurs? Plusieurs réponses possibles. Il n'y avait pas de frère ou de sœur. Ils venaient avec nous et attendaient sur place. Ils étaient à l'école, au collège ou au lycée, à la garderie ou à une activité. Je payais quelqu'un pour les garder. Le deuxième parent les gardait. Un proche les gardait. Ils restaient seuls à la maison. Autre."
+ ],
+ [
+  "Q052.mp3",
+  "Question 52",
+  "Les séances pendant la classe. Question 52. Certaines séances avaient-elles lieu pendant la classe? Oui, toutes ou presque. Oui, une partie. Non, jamais. Je ne sais plus."
+ ],
+ [
+  "Q053.mp3",
+  "Question 53",
+  "Question 53. Si oui, combien de fois par semaine? Une fois. 2 fois. 3 fois. 4 fois ou plusse. Non concerné."
+ ],
+ [
+  "Q054.mp3",
+  "Question 54",
+  "Question 54. Pendant combien de temps votre enfant quittait-il la classe, de la sortie au retour, trajet et attente compris? Moins de 45 minutes. Entre 45 minutes et une heure. Entre une heure et une heure 30. Entre une heure 30 et 2 heures. Plus de 2 heures. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q055.mp3",
+  "Question 55",
+  "Question 55. À quelle heure votre enfant quittait-il l'école, le collège ou le lycée? Plusieurs réponses possibles. 8 heures 30. 9 heures. 9 heures 30. 10 heures. 10 heures 30. 11 heures. 11 heures 30. Sur la pause du midi. 13 heures 30. 14 heures. 14 heures 30. 15 heures. 15 heures 30. 16 heures. Je ne sais plus exactement, c'était le matin. Je ne sais plus exactement, c'était l'après-midi. Non concerné."
+ ],
+ [
+  "Q056.mp3",
+  "Question 56",
+  "Question 56. Comment se passait cette sortie? Plusieurs réponses possibles. Votre enfant arrivait plus tard en classe, le matin. Votre enfant quittait la classe et y revenait dans la journée. Votre enfant quittait la classe plus tôt et n'y revenait que le lendemain. La séance tenait sur la pause du midi, sans manquer la classe. Non concerné."
+ ],
+ [
+  "Q057.mp3",
+  "Question 57",
+  "Question 57. Est-ce que manquer ces heures de classe a posé un problème? Plusieurs réponses possibles. Non, aucun. Oui, du retard dans certaines matières. Oui, l'enseignante ou l'enseignant le faisait remarquer. Oui, il fallait rattraper le soir ou le week-end. Oui, votre enfant n'aimait pas sortir de classe devant les autres. Autre. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q058.mp3",
+  "Question 58",
+  "Question 58. Quand une séance avait lieu pendant la classe, qui accompagnait votre enfant de l'école, du collège ou du lycée à la séance? Plusieurs réponses possibles. Je l'accompagnais moi-même. Le deuxième parent l'accompagnait. Un proche l'accompagnait. Une personne payée l'accompagnait. Un taxi ou un transport l'emmenait. Mon enfant y allait seul. Non concerné. Autre."
+ ],
+ [
+  "Q059.mp3",
+  "Question 59",
+  "Question 59. Est-ce que l'école, le collège ou le lycée acceptait facilement que votre enfant sorte de classe pour ses séances? Oui, sans difficulté. Oui, mais pas au début. Oui, mais il fallait se justifier à nouveau chaque année. Non, l'école, le collège ou le lycée a refusé. Non concerné."
+ ],
+ [
+  "Q060.mp3",
+  "Question 60",
+  "Question 60. Quels documents vous a-t-on demandés à l'école, au collège ou au lycée pour ces sorties régulières? Plusieurs réponses possibles. Aucun, un accord verbal a suffi. Une autorisation écrite à signer, chaque année. Une décharge de responsabilité à chaque sortie. Un projet d'accueil individualisé, un plan d'accompagnement personnalisé ou un projet personnalisé de scolarisation, qui le prévoyait. Une convention entre l'école, le collège ou le lycée et le professionnel. Un certificat ou une ordonnance du médecin. Autre. Je ne sais plus. Non concerné."
+ ],
+ [
+  "Q061.mp3",
+  "Question 61",
+  "Question 61 partie une. Si le centre s'était occupé de ces allers-retours pendant le temps scolaire, cela vous aurait-il intéressé? Oui, beaucoup. Oui, à certaines conditions. Non. Non concerné."
+ ],
+ [
+  "Q061_2.mp3",
+  "Question 61.2",
+  "Question 61 partie 2. Si oui, à certaines conditions : lesquelles? Plusieurs réponses possibles. Un prix raisonnable. Toujours la même personne, connue de mon enfant. Un message à chaque départ et à chaque arrivée. Un véhicule adapté, avec sièges auto. L'accord de l'école, du collège ou du lycée. Peu de temps de classe manqué. Non concerné. Autre : si vous cochez autre, écrivez laquelle."
+ ],
+ [
+  "Q062.mp3",
+  "Question 62",
+  "Question 62. Auriez-vous accepté que votre enfant soit emmené et ramené par quelqu'un du centre? Oui. Oui, seulement si c'est toujours la même personne, identifiée. Non, j'aurais voulu l'accompagner moi-même. Non concerné."
+ ],
+ [
+  "Q063.mp3",
+  "Question 63 (tableau)",
+  "Partie F. Le temps, hors trajets. Question 63. Par semaine, combien de temps passiez-vous sur chacune de ces tâches? Ligne une. Aide aux devoirs et aux leçons. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures. Ligne 2. Exercices demandés par les professionnels, à refaire à la maison. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures. Ligne 3. Appels, mails, relances: professionnels, école, collège ou lycée, maison départementale des personnes handicapées, mutuelle. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures. Ligne 4. Lecture de comptes rendus, de courriers, de dossiers. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures. Ligne 5. Recherche d'information, de professionnels, de solutions. Réponses possibles : Rien ou presque, ou non concerné. Moins de 30 minutes. Entre 30 minutes et une heure. Entre une et 3 heures. Entre 3 et 5 heures. Plus de 5 heures."
+ ],
+ [
+  "Q064.mp3",
+  "Question 64",
+  "Question 64. Combien de réunions pour votre enfant aviez-vous par an, environ, école, collège ou lycée, équipe éducative, maison départementale des personnes handicapées? Aucune. Une ou 2 réunions par an. Entre 3 et 5 réunions par an. Entre 6 et 10 réunions par an. Plus de 10 réunions par an."
+ ],
+ [
+  "Q065.mp3",
+  "Question 65",
+  "Question 65. Et combien de temps durait chacune de ces réunions, déplacement compris? Moins d'une heure. Entre une et 2 heures. Une demi-journée. Une journée entière. Non concerné."
+ ],
+ [
+  "Q066.mp3",
+  "Question 66",
+  "Question 66. En général, qui s'occupait des rendez-vous, des devoirs et des démarches? Surtout moi. Surtout le deuxième parent. Nous deux, à peu près à égalité. Surtout un proche. Moi seul, il n'y avait personne d'autre. Autre."
+ ],
+ [
+  "Q067.mp3",
+  "Question 67",
+  "Incidences sur votre travail. Question 67. Cet accompagnement a-t-il eu des conséquences sur votre travail, ou sur celui du deuxième parent? Plusieurs réponses possibles. Non, cela n'a rien changé au travail. Il a fallu poser des congés ou des erre té té pour les rendez-vous. Il a fallu aménager les horaires, sans perte de salaire. Il a fallu aménager les horaires, avec perte de salaire. Il a fallu réduire le temps de travail. Il a fallu arrêter de travailler. Il a fallu renoncer à une promotion, une mutation ou une reprise d'études. Autre."
+ ],
+ [
+  "Q068.mp3",
+  "Question 68",
+  "Question 68. Qui a surtout été concerné par ces changements au travail? Surtout moi. Surtout le deuxième parent. Nous deux, à peu près à égalité. Non concerné."
+ ],
+ [
+  "Q069.mp3",
+  "Question 69",
+  "Question 69. Si vous avez dû poser des congés ou des erre té té : combien de jours par an? 5 jours par an ou moins. Entre 6 et 10 jours par an. Entre 11 et 20 jours par an. 21 jours par an ou plusse. Non concerné."
+ ],
+ [
+  "Q070.mp3",
+  "Question 70",
+  "Question 70. Si le temps de travail a été réduit, de combien d'heures par semaine? 4 heures ou moins. Entre 5 et 8 heures. Entre 9 et 16 heures. 17 heures ou plusse. Non concerné."
+ ],
+ [
+  "Q071.mp3",
+  "Question 71",
+  "Question 71. Si le temps de travail a été réduit : pendant combien de temps? Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Non concerné."
+ ],
+ [
+  "Q072.mp3",
+  "Question 72",
+  "Question 72. Si une activité a été arrêtée, pendant combien de temps? Moins d'un an. Un an. 2 ou 3 ans. 4 ou 5 ans. 6 ans ou plusse. Non concerné."
+ ],
+ [
+  "Q073.mp3",
+  "Question 73",
+  "Question 73. Par an, combien de revenus votre foyer a-t-il perdus à cause de l'accompagnement de votre enfant? 1000 € ou moins. Entre 1001 et 5000 €. Entre 5001 et 15000 €. Entre 15001 et 30000 €. Plus de 30000 €. Je ne saurais pas dire. Non concerné."
+ ],
+ [
+  "Q074.mp3",
+  "Question 74",
+  "Partie G. Les autres dépenses. Passons à la somme que vous avez dépensée vous-même pour votre enfant, en plus des séances et des bilans, sur toute la durée de son accompagnement. Ne comptez pas celle liée aux trajets, on les a déjà étudiés. Question 74. Avez-vous dû équiper votre enfant spécialement pour ses apprentissages? Non, pas d'équipement particulier. Oui, uniquement pour la maison. Oui, uniquement pour l'école, le collège ou le lycée. Oui, pour les 2."
+ ],
+ [
+  "Q075.mp3",
+  "Question 75",
+  "Question 75. Sur toute la durée de son accompagnement, combien avez-vous dépensé en ordinateur, tablette, logiciels ou licences achetés spécialement pour votre enfant? Rien. 300 € ou moins. Entre 301 et 1000 €. Entre 1001 et 3000 €. 3001 € ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q076.mp3",
+  "Question 76",
+  "Question 76. Et en manuels, méthodes, jeux ou matériel adapté? Rien. 300 € ou moins. Entre 301 et 1000 €. Entre 1001 et 3000 €. 3001 € ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q077.mp3",
+  "Question 77",
+  "Question 77. Et en stages, ateliers ou séjours spécifiques à ses troubles? Rien. 300 € ou moins. Entre 301 et 1000 €. Entre 1001 et 3000 €. 3001 € ou plusse. Je ne sais plus."
+ ],
+ [
+  "Q078.mp3",
+  "Question 78",
+  "Question 78. Pour payer tout cela, quelles aides ou quels remboursements avez-vous reçus? Plusieurs réponses possibles. Un remboursement de la mutuelle. Le crédit d'impôt pour des services à domicile. L'allocation d'éducation de l'enfant handicapé. La prestation de compensation du handicap. Une aide du comité social et économique, ex comité d'entreprise, ou de l'employeur. Je n'ai reçu aucune aide. Autre."
+ ],
+ [
+  "Q079.mp3",
+  "Question 79",
+  "Question 79. Avez-vous demandé une aide ou un remboursement sans l'obtenir? Plusieurs réponses possibles. Non, rien ne m'a été refusé. Un remboursement de la mutuelle. L'allocation d'éducation de l'enfant handicapé. La prestation de compensation du handicap. Une aide du comité social et économique, ex comité d'entreprise, ou de l'employeur. Autre."
+ ],
+ [
+  "Q080.mp3",
+  "Question 80",
+  "Partie H. Le coût total. Question 80. À votre avis, combien ce parcours vous coûtait-il par an, tout compris? Une fourchette suffit. 500 € ou moins. Entre 501 et 1000 €. Entre 1001 et 2000 €. Entre 2001 et 4000 €. Plus de 4000 €. Je ne sais pas."
+ ],
+ [
+  "Encadre_avant_Q081.mp3",
+  "Encadré « Comment remplir »",
+  "Partie I. Ce que vous auriez voulu, pour votre enfant. Vous arrivez dans la dernière ligne droite! C'est la partie la plus importante pour moi : elle me dit ce dont votre enfant a bénéficié, et si cela a réellement compté pour lui ou pour elle."
+ ],
+ [
+  "Q081.mp3",
+  "Question 81 (tableau)",
+  "Question 81. Pour chaque ligne : votre enfant en a-t-il bénéficié, et était-ce important? Une seule case par ligne. Ligne une. Des séances régulières, chaque semaine. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 2. Des séances en petit groupe, avec d'autres enfants qui ont les mêmes difficultés. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 3. Tous les bilans faits au même endroit. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 4. Les résultats de tous les bilans expliqués par une seule personne, en une seule fois. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 5. Une explication donnée à votre enfant lui-même, sur son trouble et sa façon d'apprendre. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 6. Du matériel adapté prêté, au lieu de devoir l'acheter. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 7. Quelqu'un qui lui apprend à se servir de ce matériel. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 8. De l'aide aux devoirs par quelqu'un qui connaît son trouble. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 9. Quelqu'un qui lui apprend des méthodes de travail adaptées à sa façon d'apprendre. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 10. Quelqu'un qui fait les trajets entre l'école, le collège ou le lycée et ses séances, à votre place. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé. Ligne 11. Une seule personne qui organise tout le suivi pour vous. Réponses possibles : Oui, et c'était essentiel. Oui, mais ce n'était pas essentiel. Non, et ça a manqué. Non, et ça n'a rien changé."
+ ],
+ [
+  "Q082.mp3",
+  "Question 82",
+  "Question 82. Y a-t-il autre chose, qui n'est pas dans la liste au-dessus, qui aurait aidé votre enfant? Cette question est facultative."
+ ],
+ [
+  "Q083.mp3",
+  "Question 83 (tableau)",
+  "Partie J. Ce que vous auriez voulu, pour vous, parents. Question 83. Pour chaque ligne : est-ce que cela vous aurait aidé, vous, en tant que parent? Une seule case par ligne. Ligne une. Une explication simple de la différence de votre enfant, et de ce qu'elle change au quotidien. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 2. Un espace de soutien pour vous : être écouté, rencontrer d'autres parents. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 3. Des conseils pour le soir pour éviter les tensions. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 4. Un retour après chaque séance, plutôt qu'un seul compte rendu par an. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 5. Un retour régulier, par exemple toutes les 3 ou 4 séances, plutôt qu'à chaque séance ou une seule fois à la fin. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 6. Une seule personne référente, qui connaît tout le dossier et fait le lien avec les administrations à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 7. Une personne référente qui monte et suit le dossier auprès de la maison départementale des personnes handicapées à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 8. Les rendez-vous de tous vos enfants concernés au même moment, au même endroit. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 9. Le coût total de l'année annoncé à l'avance. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé."
+ ],
+ [
+  "Q084.mp3",
+  "Question 84",
+  "Question 84. Y a-t-il autre chose, qui n'est pas dans la liste au-dessus, qui vous aurait aidé, vous? Cette question est facultative."
+ ],
+ [
+  "Q085.mp3",
+  "Question 85 (tableau)",
+  "Partie K. Ce que vous auriez voulu, avec l'école, le collège ou le lycée. Question 85. Pour chaque ligne : est-ce que cela vous aurait aidé, dans vos relations avec l'école, le collège ou le lycée? Une seule case par ligne. Ligne une. Des séances pendant le temps scolaire. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 2. Quelqu'un qui vient observer votre enfant en classe, pour mieux comprendre ses difficultés. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 3. Quelqu'un, autre que l'accompagnant d'élève en situation de handicap, qui aide l'enseignant à adapter ses supports et ses consignes au profil de votre enfant. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 4. Une personne référente qui vérifie, à votre place, que les aménagements prévus sont appliqués en classe. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 5. Une personne référente qui vous accompagne aux réunions avec l'école, le collège ou le lycée. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 6. Une personne référente qui vous représente aux réunions, à votre place. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé. Ligne 7. Une personne référente qui fait le lien avec l'école, le collège ou le lycée toute l'année, sans que vous ayez à relancer. Réponses possibles : Oui, ça m'aurait vraiment aidé. Oui, mais ce n'était pas l'essentiel pour moi. Non, ça ne m'aurait pas aidé."
+ ],
+ [
+  "Q086.mp3",
+  "Question 86",
+  "Question 86. Y a-t-il autre chose, qui n'est pas dans la liste au-dessus, que vous auriez voulu avec l'école, le collège ou le lycée? Cette question est facultative."
+ ],
+ [
+  "Q087.mp3",
+  "Question 87",
+  "Partie L. Ce qui compte le plus pour vous, et à quel prix? Question 87. Dans cette liste, quels sont les 3 qui auraient compté le plus pour vous? 3 réponses. Avoir des séances régulières, chaque semaine. Passer tous les bilans au même endroit et au même moment. Avoir les résultats des bilans en une seule fois, avec leur explication. Avoir une seule personne référente, qui connaît votre dossier et fait le lien avec l'école, le collège ou le lycée et les administrations. Avoir une personne qui assure les trajets entre l'école, le collège ou le lycée et les séances, à votre place. Avoir des séances sur le temps scolaire. Avoir du matériel prêté au lieu de devoir vous équiper d'un coup. Avoir une personne qui apprend à votre enfant à se servir de son matériel adapté. Avoir de l'aide aux devoirs par quelqu'un qui connaît le trouble de votre enfant. Avoir un espace de soutien pour vous, parents. Connaître par avance le coût annuel du suivi de votre enfant."
+ ],
+ [
+  "Q087b_question_du_prix.mp3",
+  "Encadré « La question du prix » et son montant",
+  "La question du prix. Pour avoir accès à un lieu qui réunit toute cette liste, combien auriez-vous accepté de payer par mois, pour un enfant? Sans compter les séances avec les professionnels, payées à part. Écrivez le montant en euros."
+ ],
+ [
+  "Q088.mp3",
+  "Question 88",
+  "Question 88. Auriez-vous pu payer cette somme? Oui, sans difficulté. Oui, mais j'aurais dû faire des économies ailleurs. Oui, mais seulement avec une aide financière. Non, c'était trop pour notre budget."
+ ],
+ [
+  "Q089.mp3",
+  "Question 89",
+  "Question 89. À quel rythme auriez-vous préféré payer cette somme? Chaque mois. Tous les 2 mois. Tous les 3 mois. Tous les 6 mois. Une fois par an, en une seule fois."
+ ],
+ [
+  "Service_1_avant_Q090.mp3",
+  "Présentation du service 1",
+  "Partie M. 3 choses qui n'existent pas encore. Voici maintenant 3 services, que personne ne propose aujourd'hui, et que j'aimerais mettre en place. Votre avis m'est essentiel. Pour chacun de ces services, dites-nous combien vous auriez été prêt à payer par mois. Premier service : on s'occupe des trajets! Si votre enfant avait été pris en charge sur le temps scolaire, une personne référente l'aurait accompagné, avec 2 ou 3 camarades de son établissement ou d'un autre, eux aussi suivis au centre, dans la navette du centre. Soit tôt le matin : vous auriez déposé votre enfant au centre, la personne référente aurait pris le relais. Après la séance, la navette aurait assuré le retour à l'école, au collège ou au lycée. Soit en cours de journée : la navette et la personne référente seraient venues chercher votre enfant à l'école, au collège ou au lycée, l'auraient amené au centre, et auraient assuré le retour en classe après la séance. Soit en fin de journée : la navette et la personne référente seraient venues chercher votre enfant à l'école, au collège ou au lycée et l'auraient amené au centre. Et vous seriez passé au centre après la séance."
+ ],
+ [
+  "Q090.mp3",
+  "Question 90",
+  "Question 90. Est-ce que ce service de navette vous aurait intéressé? Oui. Peut-être. Non."
+ ],
+ [
+  "Q091.mp3",
+  "Question 91",
+  "Question 91. À quel tarif mensuel maximum l'auriez-vous pris? Mettez 0 si ça ne vous aurait pas intéressé. Écrivez le montant en euros."
+ ],
+ [
+  "Q092.mp3",
+  "Question 92",
+  "Question 92. Si vous avez répondu non ou peut-être à la question 90 : pour quelles raisons? Plusieurs réponses possibles. Ça aurait été trop cher. J'aurais préféré accompagner mon enfant moi-même. Je n'aurais pas eu confiance. Mon enfant n'aurait pas voulu. Je n'en avais pas besoin. Non concerné, j'ai répondu oui. Autre."
+ ],
+ [
+  "Service_2_avant_Q093.mp3",
+  "Présentation du service 2",
+  "Deuxième service : l'information après la séance. Le soir de chaque séance, vous auriez reçu un message de l'équipe vous indiquant ce que votre enfant a travaillé, et vous proposant 2 ou 3 activités simples à faire ensemble à la maison, les jours suivants, pour fixer ce qui a été appris. En tout, cela vous aurait pris environ 10 minutes."
+ ],
+ [
+  "Q093.mp3",
+  "Question 93",
+  "Question 93. Est-ce que ce service d'information après la séance vous aurait intéressé? Oui. Peut-être. Non."
+ ],
+ [
+  "Q094.mp3",
+  "Question 94",
+  "Question 94. À quel tarif mensuel maximum l'auriez-vous pris? Mettez 0 si ça ne vous aurait pas intéressé. Écrivez le montant en euros."
+ ],
+ [
+  "Q095.mp3",
+  "Question 95",
+  "Question 95. Ces activités, les auriez-vous faites avec votre enfant? Tous les soirs. Quelques fois par semaine. Le week-end. Franchement, non."
+ ],
+ [
+  "Q096.mp3",
+  "Question 96",
+  "Question 96. Comment auriez-vous voulu recevoir ce message? Plusieurs réponses possibles. Par esse èm esse, sur le téléphone d'un parent. Par esse èm esse, sur les téléphones des 2 parents. Par imèle, à un parent. Par imèle, aux 2 parents. Dans une application. Sur papier, dans le cahier. Peu importe."
+ ],
+ [
+  "Q097.mp3",
+  "Question 97",
+  "Question 97. Votre enfant a-t-il ou elle accès à un ordinateur ou une tablette à la maison pour travailler? Oui. Oui, mais partagé. Non."
+ ],
+ [
+  "Service_3_avant_Q098.mp3",
+  "Présentation du service 3",
+  "Troisième service : quelqu'un s'occupe de tout le dossier à votre place. Une personne référente, qui connaît votre enfant et son dossier, se serait occupée de toute la coordination entre les professionnels, les administrations et vous. Elle vous aurait représenté aux réunions et aurait monté vos dossiers administratifs à votre place. Vous n'auriez eu qu'un seul contact pour tout le suivi de votre enfant."
+ ],
+ [
+  "Q098.mp3",
+  "Question 98",
+  "Question 98. Est-ce que ce service de coordination complète vous aurait intéressé? Oui. Peut-être. Non."
+ ],
+ [
+  "Q099.mp3",
+  "Question 99",
+  "Question 99. À quel tarif mensuel maximum l'auriez-vous pris? Mettez 0 si ça ne vous aurait pas intéressé. Écrivez le montant en euros."
+ ],
+ [
+  "Q100.mp3",
+  "Question 100",
+  "Partie N. Et pour finir, vos mots sur vos maux. Question 100. Finalement, qu'est-ce qui aura été le plus difficile pour vous durant tout ce parcours pour votre enfant? Écrivez votre réponse."
+ ],
+ [
+  "Q101.mp3",
+  "Question 101",
+  "Question 101. Qu'est-ce qui a le mieux marché? Écrivez votre réponse."
+ ],
+ [
+  "Fin_1.mp3",
+  "Autorisation 1",
+  "Ultimes questions d'autorisation. Acceptez-vous de relayer le deuxième questionnaire auprès des familles de votre réseau, qui vivent cela aujourd'hui? Oui, à quelques familles. Oui, largement, j'en connais beaucoup. Non."
+ ],
+ [
+  "Fin_2.mp3",
+  "Autorisation 2",
+  "M'autorisez-vous à vous citer pour la dernière partie, vos mots sur vos maux? Oui, de manière anonyme. Oui, avec mon prénom. Non, cela reste entre nous deux."
+ ],
+ [
+  "Fin_3.mp3",
+  "Autorisation 3",
+  "Souhaitez-vous être tenu informé de l'ouverture du centre? Oui. Non. Si oui, indiquez votre prénom et votre adresse imèle."
+ ],
+ [
+  "Fin_4.mp3",
+  "Autorisation 4",
+  "Souhaitez-vous y prendre activement part, comités d'usagers, association, groupes de parents? Oui. Peut-être. Non."
+ ],
+ [
+  "Fin_remerciements.mp3",
+  "Mot de fin",
+  "Encore merci pour vos réponses et pour le temps que vous m'avez consacré. Je vous souhaite de douces fêtes de fin d'année, sans oublier le coucou à votre grand de ma part. Madame Tiéfine."
+ ]
 ]
